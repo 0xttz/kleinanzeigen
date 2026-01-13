@@ -1,0 +1,95 @@
+.query-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.query-item {
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.query-item:hover {
+  border-color: #4a4a4a;
+}
+
+.query-header {
+  padding: 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.query-header:hover {
+  background: #2f2f2f;
+}
+
+.query-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.query-title h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.query-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: #b0b0b0;
+  flex-wrap: wrap;
+}
+
+.query-details {
+  padding: 0 16px 16px 16px;
+  border-top: 1px solid #3a3a3a;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+.detail-grid > div {
+  color: #b0b0b0;
+}
+
+.detail-grid strong {
+  color: #e0e0e0;
+  margin-right: 8px;
+}
+
+.detail-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.detail-grid pre {
+  background: #1a1a1a;
+  padding: 8px;
+  border-radius: 4px;
+  margin-top: 4px;
+  font-size: 12px;
+  overflow-x: auto;
+}
+
+.query-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.query-actions button {
+  font-size: 13px;
+  padding: 6px 12px;
+}
