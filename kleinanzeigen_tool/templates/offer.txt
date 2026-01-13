@@ -1,0 +1,8 @@
+Hallo!
+
+Ich habe Interesse an {titel}.
+Wäre {preis} der Preis in Ordnung?
+
+Ich könnte den Artikel zeitnah abholen.
+
+Mit freundlichen Grüßen

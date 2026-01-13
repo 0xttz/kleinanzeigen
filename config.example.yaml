@@ -1,0 +1,52 @@
+# Kleinanzeigen Automation Tool - Configuration File
+# Copy this to config.yaml and customize
+
+search:
+  # Keywords to search for
+  keywords:
+    - "iPhone 13"
+    - "MacBook Pro"
+    - "Gaming PC"
+
+  # Price filters (optional)
+  min_price: null
+  max_price: 800
+
+  # Location settings
+  location: "Berlin"
+  radius_km: 50
+
+messaging:
+  # Enable automatic messaging (use with caution!)
+  auto_message: false
+
+  # AI Message Generation (requires ANTHROPIC_API_KEY in .env)
+  use_ai: true
+  ai_style: "friendly"  # Options: friendly, formal, casual
+  ai_intent: "interest"  # Options: interest, offer, question, pickup
+  ai_model: "claude-3-5-sonnet-20241022"
+
+  # Fallback template (used when AI is disabled or fails)
+  # Available: {titel}, {preis}, {verkäufer}, {ort}
+  template: |
+    Hallo!
+
+    Ist {titel} noch verfügbar?
+    Ich würde {preis} zahlen.
+
+    Viele Grüße
+
+  # Rate limiting - maximum messages per hour
+  max_per_hour: 5
+
+filters:
+  # Only show listings from last X days
+  min_days_old: 0
+  max_days_old: 3
+
+  # Exclude listings with these keywords
+  exclude_keywords:
+    - "defekt"
+    - "kaputt"
+    - "beschädigt"
+    - "Bastler"
