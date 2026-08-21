@@ -1,0 +1,385 @@
+{
+  "quelle": "listings_CALIBRATION.csv",
+  "synthetisch": true,
+  "eur_try": 56.0,
+  "n": 1000,
+  "verteilung": {
+    "Antalya": {
+      "n": 500,
+      "p10_tl": 238900.0,
+      "p25_tl": 283000.0,
+      "median_tl": 353500.0,
+      "p75_tl": 435000.0,
+      "mean_tl": 364026.0,
+      "median_year": 2010,
+      "median_km": 242630,
+      "p10_eur": 4266.071428571428,
+      "p25_eur": 5053.571428571428,
+      "median_eur": 6312.5,
+      "p75_eur": 7767.857142857143,
+      "mean_eur": 6500.464285714285
+    },
+    "Izmir": {
+      "n": 500,
+      "p10_tl": 233900.0,
+      "p25_tl": 292000.0,
+      "median_tl": 362500.0,
+      "p75_tl": 444000.0,
+      "mean_tl": 370940.0,
+      "median_year": 2011,
+      "median_km": 233058,
+      "p10_eur": 4176.785714285715,
+      "p25_eur": 5214.285714285715,
+      "median_eur": 6473.214285714285,
+      "p75_eur": 7928.571428571428,
+      "mean_eur": 6623.928571428572
+    }
+  },
+  "regression": {
+    "n": 1000,
+    "r2": 0.7060366723004043,
+    "r2_mit_modell_fe": 0.7321281642468478,
+    "jahr_koef": 0.07495886109458008,
+    "jahr_se": 0.0020455621710911997,
+    "logkm_koef": -0.11880789664905311,
+    "logkm_se": 0.021458234049434713,
+    "antalya_koef": 0.003446054347574689,
+    "antalya_se": 0.010063999418745362,
+    "jahr_koef_fe": 0.07462684349079078,
+    "logkm_koef_fe": -0.12156581157056018,
+    "antalya_koef_fe": 0.005268316554324023,
+    "antalya_se_fe": 0.00980549603328734
+  },
+  "bottom20": {
+    "schwelle_p20_tl": 271000.0,
+    "schwelle_p20_eur": 4839.285714285715,
+    "n": 201,
+    "top_modelle": [
+      {
+        "modell": "Renault Clio",
+        "n": 30,
+        "anteil_pct": 14.9,
+        "median_preis_tl": 234500.0,
+        "median_jahr": 2006,
+        "median_km": 296206
+      },
+      {
+        "modell": "Fiat Albea",
+        "n": 23,
+        "anteil_pct": 11.4,
+        "median_preis_tl": 233000.0,
+        "median_jahr": 2007,
+        "median_km": 259394
+      },
+      {
+        "modell": "Hyundai Accent",
+        "n": 19,
+        "anteil_pct": 9.5,
+        "median_preis_tl": 242000.0,
+        "median_jahr": 2006,
+        "median_km": 289888
+      },
+      {
+        "modell": "Ford Focus",
+        "n": 17,
+        "anteil_pct": 8.5,
+        "median_preis_tl": 233000.0,
+        "median_jahr": 2007,
+        "median_km": 262532
+      },
+      {
+        "modell": "Renault Symbol",
+        "n": 14,
+        "anteil_pct": 7.0,
+        "median_preis_tl": 235000.0,
+        "median_jahr": 2007,
+        "median_km": 275809
+      },
+      {
+        "modell": "Hyundai Getz",
+        "n": 14,
+        "anteil_pct": 7.0,
+        "median_preis_tl": 253500.0,
+        "median_jahr": 2008,
+        "median_km": 262487
+      },
+      {
+        "modell": "Opel Astra",
+        "n": 13,
+        "anteil_pct": 6.5,
+        "median_preis_tl": 224000.0,
+        "median_jahr": 2006,
+        "median_km": 277300
+      },
+      {
+        "modell": "Opel Corsa",
+        "n": 13,
+        "anteil_pct": 6.5,
+        "median_preis_tl": 229000.0,
+        "median_jahr": 2006,
+        "median_km": 309735
+      },
+      {
+        "modell": "Peugeot 206",
+        "n": 9,
+        "anteil_pct": 4.5,
+        "median_preis_tl": 242000.0,
+        "median_jahr": 2007,
+        "median_km": 292153
+      },
+      {
+        "modell": "Renault Megane",
+        "n": 9,
+        "anteil_pct": 4.5,
+        "median_preis_tl": 226000.0,
+        "median_jahr": 2006,
+        "median_km": 303579
+      },
+      {
+        "modell": "Fiat Linea",
+        "n": 8,
+        "anteil_pct": 4.0,
+        "median_preis_tl": 246500.0,
+        "median_jahr": 2007,
+        "median_km": 284319
+      },
+      {
+        "modell": "Honda Civic",
+        "n": 7,
+        "anteil_pct": 3.5,
+        "median_preis_tl": 251000.0,
+        "median_jahr": 2008,
+        "median_km": 284249
+      }
+    ],
+    "median_jahr": 2007,
+    "median_km": 287850,
+    "marken_anteil": {
+      "Renault": 26.4,
+      "Fiat": 17.4,
+      "Hyundai": 16.4,
+      "Opel": 12.9,
+      "Ford": 10.4,
+      "Volkswagen": 4.5,
+      "Peugeot": 4.5,
+      "Honda": 3.5
+    }
+  },
+  "shortlist": [
+    {
+      "rang": 1,
+      "province": "Antalya",
+      "modell": "Fiat Linea",
+      "jahr": 2013,
+      "km": 193827,
+      "preis_tl": 294000,
+      "preis_eur": 5250,
+      "kraftstoff": "Dizel",
+      "getriebe": "Manuel",
+      "ort": "Antalya/Konyaaltı",
+      "schaden": "Tramer Kaydı : 40000 TL",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34254889"
+    },
+    {
+      "rang": 2,
+      "province": "Izmir",
+      "modell": "Renault Clio",
+      "jahr": 2011,
+      "km": 99061,
+      "preis_tl": 300000,
+      "preis_eur": 5357,
+      "kraftstoff": "Benzin",
+      "getriebe": "Manuel",
+      "ort": "İzmir/Bornova",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30990376"
+    },
+    {
+      "rang": 3,
+      "province": "Antalya",
+      "modell": "Renault Clio",
+      "jahr": 2012,
+      "km": 163821,
+      "preis_tl": 316000,
+      "preis_eur": 5643,
+      "kraftstoff": "Dizel",
+      "getriebe": "Otomatik",
+      "ort": "Antalya/Kemer",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34559138"
+    },
+    {
+      "rang": 4,
+      "province": "Antalya",
+      "modell": "Renault Symbol",
+      "jahr": 2013,
+      "km": 178253,
+      "preis_tl": 335000,
+      "preis_eur": 5982,
+      "kraftstoff": "Dizel",
+      "getriebe": "Manuel",
+      "ort": "Antalya/Serik",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98977189"
+    },
+    {
+      "rang": 5,
+      "province": "Izmir",
+      "modell": "Dacia Sandero",
+      "jahr": 2011,
+      "km": 181796,
+      "preis_tl": 268000,
+      "preis_eur": 4786,
+      "kraftstoff": "Benzin",
+      "getriebe": "Manuel",
+      "ort": "İzmir/Menemen",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13402603"
+    },
+    {
+      "rang": 6,
+      "province": "Antalya",
+      "modell": "Toyota Corolla",
+      "jahr": 2013,
+      "km": 163716,
+      "preis_tl": 352000,
+      "preis_eur": 6286,
+      "kraftstoff": "Dizel",
+      "getriebe": "Manuel",
+      "ort": "Antalya/Side",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75594430"
+    },
+    {
+      "rang": 7,
+      "province": "Izmir",
+      "modell": "Ford Focus",
+      "jahr": 2011,
+      "km": 200779,
+      "preis_tl": 259000,
+      "preis_eur": 4625,
+      "kraftstoff": "Benzin",
+      "getriebe": "Manuel",
+      "ort": "İzmir/Gaziemir",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41180311"
+    },
+    {
+      "rang": 8,
+      "province": "Antalya",
+      "modell": "Renault Clio",
+      "jahr": 2014,
+      "km": 184223,
+      "preis_tl": 362000,
+      "preis_eur": 6464,
+      "kraftstoff": "Benzin",
+      "getriebe": "Manuel",
+      "ort": "Antalya/Aksu",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60064533"
+    },
+    {
+      "rang": 9,
+      "province": "Antalya",
+      "modell": "Ford Fiesta",
+      "jahr": 2011,
+      "km": 143557,
+      "preis_tl": 325000,
+      "preis_eur": 5804,
+      "kraftstoff": "Benzin",
+      "getriebe": "Manuel",
+      "ort": "Antalya/Kepez",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31629843"
+    },
+    {
+      "rang": 10,
+      "province": "Izmir",
+      "modell": "Renault Clio",
+      "jahr": 2012,
+      "km": 162446,
+      "preis_tl": 339000,
+      "preis_eur": 6054,
+      "kraftstoff": "Dizel",
+      "getriebe": "Manuel",
+      "ort": "İzmir/Konak",
+      "schaden": "Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş",
+      "url": "https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52389443"
+    }
+  ],
+  "flip": {
+    "n_buckets": 42,
+    "spread_p25_median_pct_median": 9.472199783204571,
+    "A_netto_eur_median": -134.43407394745287,
+    "A_netto_eur_p25": -335.0584078431872,
+    "A_netto_eur_p75": -28.123347142968473,
+    "B_netto_eur_median": 408.1821692521239,
+    "A_anteil_unter_benchmark_pct": 100.0,
+    "B_anteil_unter_benchmark_pct": 100.0,
+    "A_breakeven_rabatt_median": 0.23194987459924665,
+    "B_breakeven_rabatt_median": 0.1388768194904812,
+    "repraesentativ": {
+      "modell": "Ford Focus",
+      "jahr_bin": 2010,
+      "km_bin": "250-350k",
+      "n": 17,
+      "p25_tl": 340000.0,
+      "median_tl": 363000.0,
+      "A": {
+        "kaufpreis_tl": 340000.0,
+        "verkaufsbasis_tl": 363000.0,
+        "erloes_tl": 346146.6846966694,
+        "nebenkosten_tl": 5610.249315068493,
+        "nebenkosten_detail": {
+          "noter_dienstleistung": 1920.0,
+          "noter_harc": 1000.0,
+          "tescil_belgesi": 1511.0,
+          "trafik_sigorta_pro_rata": 329.24931506849316,
+          "plaka_basim": 850.0
+        },
+        "netto_tl": -536.4353816009061,
+        "netto_eur": -9.579203242873323
+      },
+      "B": {
+        "kaufpreis_tl": 363000.0,
+        "verkaufsbasis_tl": 363000.0,
+        "erloes_tl": 346146.6846966694,
+        "nebenkosten_tl": 5610.249315068493,
+        "nebenkosten_detail": {
+          "noter_dienstleistung": 1920.0,
+          "noter_harc": 1000.0,
+          "tescil_belgesi": 1511.0,
+          "trafik_sigorta_pro_rata": 329.24931506849316,
+          "plaka_basim": 850.0
+        },
+        "netto_tl": 22463.564618399094,
+        "netto_eur": 401.1350824714124
+      },
+      "A_breakeven_rabatt": 0.2051643161325869,
+      "B_breakeven_rabatt": 0.14204078796952713
+    }
+  },
+  "preisniveau": {
+    "gleichstand_kaufpreis_tl": 1061160.754941111,
+    "gleichstand_kaufpreis_eur": 18949.29919537698,
+    "gleichstand_ueber_deckel": true,
+    "netto_eur_bei_200k_5pct": 265.99683008835024,
+    "netto_eur_bei_500k_5pct": 514.717539995827,
+    "breakeven_bei_200k_pct": 25.47509949212321,
+    "breakeven_bei_350k_pct": 14.717744946075284,
+    "breakeven_bei_500k_pct": 10.414803127656114,
+    "netto_eur_bei_350k_5pct": 390.35718504208836,
+    "nebenkosten_tl_bei_350k": 5610.249315068493
+  },
+  "provinzvergleich": {
+    "median_izmir_tl": 362500.0,
+    "median_antalya_tl": 353500.0,
+    "roher_gap_pct": -2.4827586206896513,
+    "bereinigter_gap_pct": 0.5268316554324023,
+    "bereinigter_gap_se_pct": 0.980549603328734,
+    "signifikant_5pct": false,
+    "noetiger_gap_fuer_handel_pct": 6.5605700459161325,
+    "nebenkosten_pct_vom_preis": 1.5605700459161316,
+    "traegt_arbitrage": false
+  }
+}

@@ -1,0 +1,1001 @@
+province,brand,model,year,km,price_tl,city,district,fuel,transmission,damage_record,listing_date,url
+Izmir,Ford,Focus,2013,241895,558000,İzmir,Gaziemir,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 306000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89426405
+Izmir,Volkswagen,Golf,2006,315618,268000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95756518
+Izmir,Renault,Clio,2008,288650,326000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15665561
+Izmir,Fiat,Albea,2009,282735,341000,İzmir,Menemen,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26455620
+Izmir,Volkswagen,Golf,2012,277530,453000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77920562
+Izmir,Peugeot,301,2014,224422,585000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42439186
+Izmir,Hyundai,Accent,2011,245466,347000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 94000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36156107
+Izmir,Renault,Clio,2013,187255,452000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92896522
+Izmir,Fiat,Albea,2006,320143,205000,İzmir,Çiğli,Benzin,Otomatik,Tramer Kaydı : 11000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75141108
+Izmir,Hyundai,Accent,2012,253680,337000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Tramer Kaydı : 28000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34175198
+Izmir,Fiat,Linea,2010,211478,395000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68991230
+Izmir,Honda,Civic,2011,225419,401000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 211000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/85031465
+Izmir,Peugeot,206,2012,126890,514000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23896991
+Izmir,Fiat,Doblo,2017,191845,516000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32195181
+Izmir,Ford,Focus,2011,201855,451000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92082730
+Izmir,Ford,Focus,2013,121124,450000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98019831
+Izmir,Peugeot,206,2007,297425,218000,İzmir,Bornova,Dizel,Manuel,Tramer Kaydı : 39000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86985659
+Izmir,Ford,Fiesta,2008,311244,286000,İzmir,Karabağlar,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84048905
+Izmir,Opel,Astra,2011,243152,347000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31409560
+Izmir,Dacia,Sandero,2010,237516,425000,İzmir,Gaziemir,Dizel,Manuel,Tramer Kaydı : 26000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19240877
+Izmir,Ford,Focus,2012,276344,516000,İzmir,Buca,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 309000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94743845
+Izmir,Fiat,Albea,2007,282346,224000,İzmir,Karşıyaka,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73378536
+Izmir,Ford,Fiesta,2009,210367,416000,İzmir,Menemen,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88110447
+Izmir,Renault,Clio,2016,176777,544000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35110317
+Izmir,Renault,Symbol,2010,249172,290000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26727105
+Izmir,Dacia,Sandero,2012,206706,357000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16681417
+Izmir,Renault,Symbol,2010,252816,361000,İzmir,Çiğli,Dizel,Manuel,Tramer Kaydı : 84000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31816290
+Izmir,Renault,Clio,2010,170512,519000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53666487
+Izmir,Hyundai,Accent,2014,231383,415000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/91046770
+Izmir,Peugeot,206,2011,251234,333000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 287000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30420161
+Izmir,Fiat,Linea,2015,203301,527000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22181265
+Izmir,Renault,Clio,2010,257388,429000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25011363
+Izmir,Fiat,Doblo,2010,285298,365000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57136480
+Izmir,Opel,Astra,2003,298449,159000,İzmir,Torbalı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36739602
+Izmir,Ford,Fiesta,2011,194666,304000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72169623
+Izmir,Renault,Clio,2010,198855,303000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33370588
+Izmir,Opel,Corsa,2005,353922,177000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 157000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82669403
+Izmir,Renault,Symbol,2012,233791,356000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95242030
+Izmir,Opel,Corsa,2008,196167,225000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25483072
+Izmir,Peugeot,206,2010,227216,338000,İzmir,Gaziemir,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57119976
+Izmir,Renault,Megane,2017,146287,557000,İzmir,Karşıyaka,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94820792
+Izmir,Fiat,Albea,2004,184832,266000,İzmir,Çiğli,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45022716
+Izmir,Ford,Focus,2009,236639,305000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 370000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94078068
+Izmir,Renault,Megane,2009,264784,435000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30106961
+Izmir,Opel,Astra,2011,225414,346000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86936772
+Izmir,Opel,Astra,2010,215062,329000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33681330
+Izmir,Renault,Symbol,2013,202660,350000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 122000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52261072
+Izmir,Renault,Clio,2008,250672,271000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77747460
+Izmir,Dacia,Sandero,2013,221837,355000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 138000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30264534
+Izmir,Renault,Clio,2009,320551,383000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 280000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60460842
+Izmir,Renault,Clio,2012,222236,394000,İzmir,Çiğli,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47711236
+Izmir,Peugeot,301,2016,129595,430000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92010176
+Izmir,Opel,Astra,2014,87019,490000,İzmir,Konak,Dizel,Manuel,Tramer Kaydı : 35000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71767992
+Izmir,Volkswagen,Polo,2011,253645,351000,İzmir,Buca,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 120000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64070243
+Izmir,Fiat,Albea,2010,207632,349000,İzmir,Konak,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37638197
+Izmir,Dacia,Sandero,2015,177487,562000,İzmir,Çiğli,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34372187
+Izmir,Opel,Corsa,2015,193308,466000,İzmir,Buca,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98432300
+Izmir,Volkswagen,Golf,2010,347029,338000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59265202
+Izmir,Ford,Focus,2011,200779,259000,İzmir,Gaziemir,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41180311
+Izmir,Peugeot,301,2012,187543,362000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45484007
+Izmir,Fiat,Linea,2010,247716,329000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75100990
+Izmir,Renault,Megane,2009,183544,353000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30546972
+Izmir,Renault,Megane,2009,237845,403000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66088410
+Izmir,Dacia,Sandero,2014,237676,507000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27743503
+Izmir,Dacia,Sandero,2011,181796,268000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13402603
+Izmir,Honda,Civic,2011,261378,412000,İzmir,Karabağlar,Benzin,Manuel,Tramer Kaydı : 23000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34235653
+Izmir,Hyundai,Accent,2009,224865,268000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65240349
+Izmir,Hyundai,Accent,2016,138651,559000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61527305
+Izmir,Fiat,Linea,2012,198696,343000,İzmir,Karabağlar,Benzin & LPG,Manuel,Tramer Kaydı : 66000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88349919
+Izmir,Dacia,Sandero,2012,267192,427000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95210509
+Izmir,Hyundai,Accent,2012,213565,494000,İzmir,Buca,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/91633038
+Izmir,Dacia,Sandero,2008,299870,313000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90895009
+Izmir,Fiat,Albea,2011,314698,339000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14678234
+Izmir,Fiat,Linea,2011,163672,333000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/97503072
+Izmir,Renault,Clio,2012,203710,371000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Tramer Kaydı : 26000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10284543
+Izmir,Renault,Symbol,2016,177632,590000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92090195
+Izmir,Hyundai,Accent,2011,208754,345000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82076551
+Izmir,Opel,Astra,2016,81124,542000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47151573
+Izmir,Hyundai,Accent,2009,243622,251000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25771500
+Izmir,Renault,Megane,2008,271236,226000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45188430
+Izmir,Renault,Symbol,2013,98594,595000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/70457332
+Izmir,Ford,Fiesta,2012,235585,427000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60758343
+Izmir,Renault,Clio,2007,305820,240000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 315000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78448852
+Izmir,Peugeot,206,2012,217134,355000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74119010
+Izmir,Hyundai,Accent,2006,355023,173000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20880887
+Izmir,Renault,Symbol,2010,338497,275000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69569074
+Izmir,Peugeot,206,2007,298508,282000,İzmir,Karabağlar,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/85549882
+Izmir,Ford,Focus,2005,344557,203000,İzmir,Torbalı,Benzin & LPG,Manuel,Tramer Kaydı : 80000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77319088
+Izmir,Ford,Focus,2008,251906,270000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82316193
+Izmir,Renault,Symbol,2008,278503,270000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29648373
+Izmir,Hyundai,Getz,2009,204916,351000,İzmir,Bornova,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40396631
+Izmir,Ford,Focus,2012,323449,340000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92229755
+Izmir,Renault,Megane,2014,214922,562000,İzmir,Buca,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56824744
+Izmir,Renault,Symbol,2011,171688,314000,İzmir,Karabağlar,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31029688
+Izmir,Renault,Megane,2010,261291,323000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 113000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89653373
+Izmir,Volkswagen,Polo,2010,259708,452000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76431761
+Izmir,Renault,Clio,2009,183500,336000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67198372
+Izmir,Opel,Corsa,2008,245093,275000,İzmir,Çiğli,Dizel,Otomatik,Tramer Kaydı : 37000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68123402
+Izmir,Opel,Astra,2013,270582,353000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 178000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87652085
+Izmir,Opel,Astra,2008,310280,397000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Tramer Kaydı : 76000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14066535
+Izmir,Volkswagen,Polo,2010,235776,349000,İzmir,Çiğli,Dizel,Manuel,Tramer Kaydı : 11000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95024309
+Izmir,Ford,Focus,2012,218851,452000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54265816
+Izmir,Opel,Astra,2005,280492,198000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13552640
+Izmir,Volkswagen,Polo,2005,403603,212000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39636667
+Izmir,Renault,Symbol,2010,227737,409000,İzmir,Karşıyaka,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67833836
+Izmir,Fiat,Linea,2012,201894,526000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 142000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51052814
+Izmir,Volkswagen,Golf,2011,230406,335000,İzmir,Torbalı,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15260944
+Izmir,Ford,Fiesta,2011,246978,421000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98179922
+Izmir,Renault,Clio,2012,135631,598000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84871192
+Izmir,Fiat,Linea,2008,266291,276000,İzmir,Çiğli,Hibrit,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90473987
+Izmir,Renault,Megane,2011,264615,389000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72198262
+Izmir,Fiat,Doblo,2011,256923,381000,İzmir,Karşıyaka,Benzin,Manuel,Tramer Kaydı : 52000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66106659
+Izmir,Fiat,Albea,2011,190417,414000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72946616
+Izmir,Renault,Clio,2015,216003,526000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73210878
+Izmir,Volkswagen,Golf,2008,303750,325000,İzmir,Menemen,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90332682
+Izmir,Honda,Civic,2009,250175,400000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 332000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71733612
+Izmir,Fiat,Linea,2007,245164,241000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54708087
+Izmir,Ford,Fiesta,2011,255883,384000,İzmir,Bornova,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30457636
+Izmir,Opel,Corsa,2015,235289,466000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62439581
+Izmir,Fiat,Linea,2015,217120,578000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90419281
+Izmir,Opel,Astra,2009,144545,308000,İzmir,Bornova,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13514946
+Izmir,Volkswagen,Golf,2009,311132,400000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52289182
+Izmir,Fiat,Albea,2009,206839,264000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94005284
+Izmir,Renault,Clio,2014,216369,564000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23836341
+Izmir,Fiat,Albea,2012,106974,512000,İzmir,Karabağlar,Dizel,Manuel,Tramer Kaydı : 16000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92599907
+Izmir,Renault,Clio,2002,395636,174000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61268920
+Izmir,Hyundai,Accent,2008,254889,301000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/83804545
+Izmir,Renault,Symbol,2010,208301,366000,İzmir,Bayraklı,Dizel,Manuel,Tramer Kaydı : 87000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61021039
+Izmir,Toyota,Corolla,2006,315334,237000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78569859
+Izmir,Renault,Megane,2015,176376,513000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48432043
+Izmir,Fiat,Albea,2005,308365,234000,İzmir,Buca,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75995575
+Izmir,Volkswagen,Polo,2012,222561,351000,İzmir,Karabağlar,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89319203
+Izmir,Peugeot,206,2010,114275,380000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94728787
+Izmir,Volkswagen,Golf,2010,236176,392000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10570510
+Izmir,Renault,Clio,2010,316777,278000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50602832
+Izmir,Hyundai,Accent,2014,202687,505000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87967709
+Izmir,Hyundai,Getz,2011,223029,437000,İzmir,Çiğli,Dizel,Manuel,Tramer Kaydı : 76000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65028648
+Izmir,Renault,Symbol,2014,206667,418000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11752814
+Izmir,Renault,Clio,2013,214773,372000,İzmir,Konak,Dizel,Manuel,Tramer Kaydı : 40000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59106706
+Izmir,Fiat,Albea,2012,236714,401000,İzmir,Gaziemir,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15439136
+Izmir,Toyota,Corolla,2008,224019,318000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52031508
+Izmir,Fiat,Linea,2009,251109,299000,İzmir,Bayraklı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88790063
+Izmir,Renault,Symbol,2013,129370,391000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44734737
+Izmir,Ford,Fiesta,2015,124969,539000,İzmir,Torbalı,Dizel,Otomatik,Tramer Kaydı : 14000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53966861
+Izmir,Opel,Astra,2008,205788,224000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82376769
+Izmir,Dacia,Sandero,2009,214745,250000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45595049
+Izmir,Renault,Clio,2010,241618,417000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82407188
+Izmir,Peugeot,206,2007,297168,230000,İzmir,Gaziemir,Dizel,Manuel,Tramer Kaydı : 32000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32844083
+Izmir,Hyundai,Accent,2008,318112,331000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47324832
+Izmir,Ford,Fiesta,2009,169660,372000,İzmir,Torbalı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 243000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92744487
+Izmir,Ford,Fiesta,2012,253984,430000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13022157
+Izmir,Opel,Corsa,2009,287452,288000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24499368
+Izmir,Opel,Astra,2010,146985,385000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81544167
+Izmir,Hyundai,Accent,2013,236874,540000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92965893
+Izmir,Fiat,Linea,2010,332096,278000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63784917
+Izmir,Renault,Clio,2013,259616,466000,İzmir,Gaziemir,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89823862
+Izmir,Opel,Astra,2010,211382,374000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11350992
+Izmir,Honda,Civic,2007,271623,327000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15821981
+Izmir,Toyota,Corolla,2011,250902,405000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17228520
+Izmir,Ford,Focus,2010,290865,292000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59534870
+Izmir,Peugeot,206,2010,292153,263000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26661947
+Izmir,Renault,Clio,2010,182649,344000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11097109
+Izmir,Toyota,Corolla,2008,246364,329000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60537195
+Izmir,Ford,Fiesta,2012,158380,554000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10650646
+Izmir,Renault,Symbol,2003,278292,166000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62622296
+Izmir,Fiat,Albea,2012,194369,377000,İzmir,Çiğli,Dizel,Manuel,Tramer Kaydı : 13000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52744651
+Izmir,Renault,Symbol,2010,199820,255000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Tramer Kaydı : 74000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79996184
+Izmir,Peugeot,301,2016,170830,484000,İzmir,Buca,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86718487
+Izmir,Opel,Corsa,2011,274152,306000,İzmir,Çiğli,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33322294
+Izmir,Ford,Focus,2012,259998,440000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98366036
+Izmir,Volkswagen,Polo,2015,152888,484000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96856725
+Izmir,Dacia,Sandero,2011,346436,397000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37752678
+Izmir,Peugeot,206,2007,339894,242000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44663560
+Izmir,Peugeot,301,2014,128234,585000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94047488
+Izmir,Fiat,Linea,2010,170442,283000,İzmir,Çiğli,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28233310
+Izmir,Honda,Civic,2009,264363,359000,İzmir,Bayraklı,Dizel,Manuel,Tramer Kaydı : 32000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16521253
+Izmir,Fiat,Linea,2011,255849,291000,İzmir,Torbalı,Benzin,Manuel,Tramer Kaydı : 76000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47593514
+Izmir,Renault,Clio,2011,99061,300000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30990376
+Izmir,Renault,Clio,2009,241298,235000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84836654
+Izmir,Renault,Clio,2009,172718,320000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12365923
+Izmir,Ford,Fiesta,2016,223335,400000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Tramer Kaydı : 67000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76462755
+Izmir,Ford,Fiesta,2015,191332,401000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84800975
+Izmir,Hyundai,Accent,2002,294032,211000,İzmir,Çiğli,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15880491
+Izmir,Renault,Symbol,2010,301003,222000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15413301
+Izmir,Renault,Clio,2014,185114,396000,İzmir,Bayraklı,Benzin & LPG,Manuel,Tramer Kaydı : 12000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10759785
+Izmir,Opel,Astra,2011,223898,327000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32833044
+Izmir,Renault,Clio,2010,168517,333000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96083367
+Izmir,Fiat,Albea,2010,218258,267000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89228566
+Izmir,Renault,Symbol,2007,328993,341000,İzmir,Karşıyaka,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90852256
+Izmir,Hyundai,Accent,2013,244770,482000,İzmir,Karşıyaka,Benzin,Manuel,Tramer Kaydı : 18000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54102640
+Izmir,Renault,Symbol,2016,166670,536000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98620658
+Izmir,Hyundai,Accent,2011,234815,420000,İzmir,Menemen,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87325851
+Izmir,Renault,Clio,2010,176143,404000,İzmir,Karabağlar,Benzin & LPG,Otomatik,Tramer Kaydı : 82000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81897616
+Izmir,Renault,Clio,2012,205332,485000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30622849
+Izmir,Ford,Focus,2013,138318,592000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26245441
+Izmir,Fiat,Albea,2011,214571,246000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58366184
+Izmir,Fiat,Linea,2014,226104,473000,İzmir,Buca,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16170311
+Izmir,Ford,Fiesta,2012,313183,357000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18840456
+Izmir,Toyota,Corolla,2008,203168,306000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41739254
+Izmir,Peugeot,206,2011,164477,343000,İzmir,Torbalı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 258000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76701061
+Izmir,Fiat,Linea,2012,169369,426000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 119000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60126745
+Izmir,Dacia,Sandero,2008,292827,273000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36401696
+Izmir,Volkswagen,Golf,2009,168941,346000,İzmir,Bayraklı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90754651
+Izmir,Peugeot,206,2010,253199,348000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81287329
+Izmir,Hyundai,Getz,2011,146263,390000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29018855
+Izmir,Ford,Fiesta,2007,299080,230000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21603485
+Izmir,Fiat,Linea,2009,255802,349000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50753648
+Izmir,Fiat,Doblo,2011,256505,270000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57317985
+Izmir,Renault,Symbol,2010,219773,385000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/97860187
+Izmir,Renault,Symbol,2009,321493,358000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35729594
+Izmir,Honda,Civic,2012,303909,549000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95757472
+Izmir,Dacia,Sandero,2018,160559,524000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17564047
+Izmir,Renault,Megane,2014,163463,578000,İzmir,Menemen,Benzin,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 373000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30658028
+Izmir,Toyota,Corolla,2011,302053,366000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55758716
+Izmir,Renault,Clio,2010,224313,297000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 356000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16064469
+Izmir,Hyundai,Accent,2014,224573,377000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 372000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41185455
+Izmir,Toyota,Corolla,2010,283380,329000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73524520
+Izmir,Hyundai,Accent,2011,195261,340000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19422084
+Izmir,Renault,Megane,2016,196096,525000,İzmir,Buca,Dizel,Otomatik,Tramer Kaydı : 45000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38116415
+Izmir,Fiat,Linea,2013,138137,466000,İzmir,Bornova,Dizel,Otomatik,Tramer Kaydı : 59000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39829537
+Izmir,Volkswagen,Polo,2011,197616,580000,İzmir,Gaziemir,Benzin & LPG,Manuel,Tramer Kaydı : 13000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57919774
+Izmir,Hyundai,Accent,2005,289888,167000,İzmir,Karabağlar,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93412358
+Izmir,Renault,Clio,2006,334351,199000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12708443
+Izmir,Fiat,Linea,2012,156285,416000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33244371
+Izmir,Renault,Megane,2014,151581,556000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63925130
+Izmir,Fiat,Linea,2012,288069,393000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93771757
+Izmir,Renault,Symbol,2009,313839,367000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12768893
+Izmir,Fiat,Egea,2015,169455,582000,İzmir,Konak,Dizel,Otomatik,Tramer Kaydı : 29000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57056089
+Izmir,Renault,Megane,2012,225814,371000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59791768
+Izmir,Hyundai,Getz,2011,211841,362000,İzmir,Çiğli,Dizel,Manuel,Tramer Kaydı : 79000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15637840
+Izmir,Honda,Civic,2010,152505,467000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45401650
+Izmir,Peugeot,206,2009,279939,265000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28913563
+Izmir,Peugeot,206,2009,350754,310000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43594129
+Izmir,Renault,Clio,2007,275869,433000,İzmir,Karabağlar,Benzin,Manuel,Tramer Kaydı : 67000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22048147
+Izmir,Renault,Megane,2010,243888,362000,İzmir,Torbalı,Dizel,Manuel,Tramer Kaydı : 52000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64129571
+Izmir,Renault,Megane,2014,163195,545000,İzmir,Gaziemir,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50758515
+Izmir,Renault,Symbol,2008,226527,259000,İzmir,Karabağlar,Benzin,Manuel,Tramer Kaydı : 87000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58826340
+Izmir,Fiat,Albea,2008,165224,272000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60367862
+Izmir,Opel,Astra,2011,273892,393000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50244877
+Izmir,Volkswagen,Golf,2014,85375,483000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17935355
+Izmir,Renault,Megane,2011,252434,367000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71852129
+Izmir,Volkswagen,Golf,2007,260503,292000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41892166
+Izmir,Ford,Focus,2013,166781,396000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29256151
+Izmir,Renault,Clio,2016,176148,496000,İzmir,Torbalı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57124432
+Izmir,Renault,Symbol,2014,122279,499000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56593526
+Izmir,Fiat,Linea,2012,223773,557000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33604219
+Izmir,Opel,Corsa,2008,192713,344000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15015082
+Izmir,Renault,Megane,2007,369948,242000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96971001
+Izmir,Ford,Fiesta,2013,212056,310000,İzmir,Gaziemir,Dizel,Manuel,Tramer Kaydı : 75000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51233462
+Izmir,Honda,Civic,2008,214764,404000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30139043
+Izmir,Hyundai,Accent,2004,275157,177000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75511061
+Izmir,Volkswagen,Polo,2006,346909,293000,İzmir,Karabağlar,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14231350
+Izmir,Opel,Corsa,2012,265289,447000,İzmir,Karşıyaka,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57275119
+Izmir,Dacia,Sandero,2017,177126,441000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80204263
+Izmir,Volkswagen,Golf,2008,310989,318000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92597452
+Izmir,Renault,Clio,2009,342456,279000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14926637
+Izmir,Renault,Symbol,2012,117960,389000,İzmir,Karabağlar,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68969057
+Izmir,Volkswagen,Golf,2012,172888,367000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 275000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15833380
+Izmir,Fiat,Linea,2012,227951,366000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63525657
+Izmir,Renault,Symbol,2010,259852,304000,İzmir,Torbalı,Benzin,Otomatik,Tramer Kaydı : 46000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94380252
+Izmir,Ford,Focus,2006,380077,233000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35402962
+Izmir,Renault,Clio,2010,305871,462000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65706652
+Izmir,Fiat,Doblo,2011,224109,357000,İzmir,Bornova,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 339000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27474951
+Izmir,Hyundai,Accent,2008,291236,358000,İzmir,Torbalı,Dizel,Manuel,Tramer Kaydı : 54000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44835272
+Izmir,Fiat,Doblo,2010,300141,287000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90516020
+Izmir,Dacia,Sandero,2012,191271,550000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62168214
+Izmir,Renault,Clio,2010,226673,365000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48664177
+Izmir,Renault,Symbol,2016,179944,536000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57433008
+Izmir,Volkswagen,Golf,2009,320210,399000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/83442358
+Izmir,Renault,Symbol,2005,293748,231000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40413868
+Izmir,Peugeot,206,2010,262042,322000,İzmir,Bornova,Benzin & LPG,Manuel,Tramer Kaydı : 42000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78992181
+Izmir,Dacia,Sandero,2014,235860,482000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78225398
+Izmir,Fiat,Albea,2005,248342,191000,İzmir,Gaziemir,Benzin,Manuel,Tramer Kaydı : 15000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75982800
+Izmir,Toyota,Corolla,2015,212505,509000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28787204
+Izmir,Fiat,Linea,2009,289322,351000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89913489
+Izmir,Ford,Focus,2007,311052,282000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93557736
+Izmir,Fiat,Albea,2005,324108,161000,İzmir,Buca,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51134413
+Izmir,Toyota,Corolla,2013,290987,460000,İzmir,Torbalı,Benzin,Manuel,Tramer Kaydı : 50000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41565483
+Izmir,Volkswagen,Polo,2006,344943,237000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87018786
+Izmir,Peugeot,206,2012,227894,363000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56325023
+Izmir,Honda,Civic,2009,223606,408000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72181878
+Izmir,Opel,Astra,2009,237899,262000,İzmir,Torbalı,Benzin & LPG,Otomatik,Tramer Kaydı : 59000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29352709
+Izmir,Fiat,Albea,2008,271939,214000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29612028
+Izmir,Renault,Megane,2012,241292,439000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62440751
+Izmir,Fiat,Linea,2012,196643,493000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81393525
+Izmir,Ford,Fiesta,2011,147786,389000,İzmir,Çiğli,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96496718
+Izmir,Opel,Astra,2011,224403,368000,İzmir,Buca,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16156160
+Izmir,Opel,Corsa,2011,215630,510000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71965547
+Izmir,Renault,Clio,2007,232597,302000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81648681
+Izmir,Fiat,Egea,2015,145895,498000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64280128
+Izmir,Renault,Symbol,2008,271677,246000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57405736
+Izmir,Ford,Fiesta,2012,269758,363000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38120410
+Izmir,Opel,Corsa,2010,402240,287000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48643600
+Izmir,Opel,Astra,2008,342775,295000,İzmir,Buca,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19642119
+Izmir,Renault,Clio,2012,216661,453000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 124000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27168216
+Izmir,Volkswagen,Polo,2016,146767,527000,İzmir,Çiğli,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/91920001
+Izmir,Fiat,Albea,2011,241915,350000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22819325
+Izmir,Dacia,Sandero,2012,250504,384000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21359930
+Izmir,Hyundai,Accent,2015,123467,551000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54748207
+Izmir,Opel,Corsa,2014,131979,416000,İzmir,Menemen,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66053305
+Izmir,Opel,Astra,2012,270976,490000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95710341
+Izmir,Renault,Clio,2017,206252,569000,İzmir,Menemen,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46044379
+Izmir,Fiat,Linea,2010,194487,345000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 379000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44893144
+Izmir,Dacia,Sandero,2015,164416,489000,İzmir,Menemen,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67348222
+Izmir,Honda,Civic,2008,224421,262000,İzmir,Karabağlar,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94238184
+Izmir,Ford,Focus,2006,327437,232000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78416893
+Izmir,Volkswagen,Golf,2011,228300,308000,İzmir,Bornova,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95024947
+Izmir,Ford,Focus,2009,233698,458000,İzmir,Karşıyaka,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30810700
+Izmir,Ford,Focus,2004,174893,334000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20986140
+Izmir,Volkswagen,Polo,2013,197650,491000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67696579
+Izmir,Honda,Civic,2011,174022,373000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39948972
+Izmir,Hyundai,Getz,2005,265953,246000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 258000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46001489
+Izmir,Renault,Symbol,2011,172408,469000,İzmir,Karşıyaka,Dizel,Otomatik,Tramer Kaydı : 9000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50754272
+Izmir,Renault,Clio,2010,318403,328000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76062427
+Izmir,Opel,Astra,2006,210481,218000,İzmir,Çiğli,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82853561
+Izmir,Hyundai,Getz,2009,240249,269000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/83503126
+Izmir,Opel,Corsa,2010,167444,270000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94873392
+Izmir,Opel,Astra,2010,231907,334000,İzmir,Karabağlar,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12133629
+Izmir,Renault,Megane,2009,305067,310000,İzmir,Torbalı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/70660487
+Izmir,Renault,Clio,2012,236585,436000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40752666
+Izmir,Volkswagen,Golf,2013,209960,324000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81010218
+Izmir,Fiat,Linea,2015,168668,444000,İzmir,Karşıyaka,Hibrit,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10162827
+Izmir,Dacia,Sandero,2015,176079,481000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41318912
+Izmir,Ford,Focus,2008,213355,367000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93533173
+Izmir,Dacia,Sandero,2010,193038,329000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35628456
+Izmir,Fiat,Albea,2010,217160,357000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80681186
+Izmir,Toyota,Corolla,2011,195874,413000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77360165
+Izmir,Volkswagen,Polo,2011,136731,543000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 258000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47421906
+Izmir,Renault,Clio,2013,158803,453000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81301372
+Izmir,Volkswagen,Golf,2015,184231,598000,İzmir,Buca,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61158985
+Izmir,Ford,Focus,2006,250572,199000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16261358
+Izmir,Volkswagen,Golf,2011,189899,480000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79139414
+Izmir,Opel,Corsa,2013,158209,488000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90216198
+Izmir,Hyundai,Getz,2010,230975,367000,İzmir,Bayraklı,Benzin & LPG,Otomatik,Tramer Kaydı : 70000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36828948
+Izmir,Hyundai,Accent,2010,246526,334000,İzmir,Gaziemir,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34393461
+Izmir,Renault,Clio,2013,158185,452000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36107148
+Izmir,Renault,Megane,2014,193628,444000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32171082
+Izmir,Peugeot,206,2010,323658,294000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31415095
+Izmir,Toyota,Corolla,2014,175635,430000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60367636
+Izmir,Ford,Focus,2010,238174,386000,İzmir,Karabağlar,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/85713841
+Izmir,Fiat,Egea,2015,192844,551000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29727142
+Izmir,Opel,Corsa,2013,270880,388000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23435395
+Izmir,Fiat,Albea,2009,250525,289000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74212197
+Izmir,Dacia,Sandero,2014,163347,437000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81907689
+Izmir,Renault,Megane,2012,223387,383000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14538137
+Izmir,Opel,Corsa,2015,147367,588000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77699145
+Izmir,Peugeot,301,2015,158399,568000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50669559
+Izmir,Ford,Focus,2005,259086,201000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77152826
+Izmir,Fiat,Doblo,2008,302750,248000,İzmir,Çiğli,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71091714
+Izmir,Renault,Megane,2014,208445,528000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94849461
+Izmir,Fiat,Linea,2016,209700,531000,İzmir,Torbalı,Benzin & LPG,Otomatik,Tramer Kaydı : 62000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93035628
+Izmir,Hyundai,Getz,2007,293198,232000,İzmir,Torbalı,Benzin & LPG,Otomatik,Tramer Kaydı : 89000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99824249
+Izmir,Renault,Clio,2012,285236,420000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77792376
+Izmir,Fiat,Doblo,2009,253610,330000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39066069
+Izmir,Renault,Symbol,2013,201875,467000,İzmir,Gaziemir,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88246866
+Izmir,Toyota,Corolla,2013,218348,459000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72486393
+Izmir,Ford,Focus,2008,277499,336000,İzmir,Karabağlar,Dizel,Manuel,Tramer Kaydı : 39000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21378729
+Izmir,Renault,Symbol,2007,293986,208000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34912782
+Izmir,Fiat,Linea,2007,307020,217000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67211455
+Izmir,Hyundai,Accent,2009,284802,284000,İzmir,Karabağlar,Dizel,Manuel,Tramer Kaydı : 45000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28269769
+Izmir,Opel,Astra,2011,218323,405000,İzmir,Buca,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 290000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96855632
+Izmir,Renault,Symbol,2012,205718,332000,İzmir,Gaziemir,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98753470
+Izmir,Renault,Symbol,2016,243448,471000,İzmir,Buca,Benzin,Manuel,Tramer Kaydı : 79000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12653381
+Izmir,Renault,Megane,2003,280644,198000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52823772
+Izmir,Volkswagen,Polo,2013,233021,469000,İzmir,Karşıyaka,Dizel,Manuel,Tramer Kaydı : 16000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42056504
+Izmir,Renault,Symbol,2010,354900,348000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33626991
+Izmir,Opel,Astra,2011,283601,455000,İzmir,Konak,Dizel,Otomatik,Tramer Kaydı : 23000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92686835
+Izmir,Opel,Corsa,2010,234138,338000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 400000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90555137
+Izmir,Renault,Clio,2014,182160,574000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 173000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92153349
+Izmir,Ford,Focus,2012,257180,360000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58595009
+Izmir,Fiat,Albea,2008,178531,254000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19282484
+Izmir,Honda,Civic,2008,284249,263000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89386318
+Izmir,Opel,Corsa,2013,222938,435000,İzmir,Konak,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44770634
+Izmir,Renault,Clio,2007,308475,268000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58569569
+Izmir,Hyundai,Accent,2006,328040,174000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25995712
+Izmir,Hyundai,Accent,2011,205794,355000,İzmir,Buca,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32746804
+Izmir,Renault,Symbol,2011,233096,370000,İzmir,Karabağlar,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 335000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17280286
+Izmir,Peugeot,206,2009,308448,277000,İzmir,Gaziemir,Dizel,Manuel,Tramer Kaydı : 77000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11857850
+Izmir,Opel,Corsa,2009,207719,315000,İzmir,Konak,Dizel,Manuel,Tramer Kaydı : 62000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75390515
+Izmir,Renault,Clio,2010,231589,361000,İzmir,Karşıyaka,Dizel,Otomatik,Tramer Kaydı : 47000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98042904
+Izmir,Honda,Civic,2010,314290,380000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94534143
+Izmir,Toyota,Corolla,2011,213769,378000,İzmir,Karabağlar,Dizel,Manuel,Tramer Kaydı : 26000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39709395
+Izmir,Renault,Clio,2004,311762,217000,İzmir,Karşıyaka,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60434903
+Izmir,Renault,Symbol,2009,317885,375000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 391000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49978160
+Izmir,Opel,Astra,2010,209171,313000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37224233
+Izmir,Renault,Clio,2014,217679,387000,İzmir,Bayraklı,Benzin & LPG,Manuel,Tramer Kaydı : 44000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10430119
+Izmir,Renault,Clio,2010,254600,357000,İzmir,Torbalı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79084638
+Izmir,Renault,Clio,2013,214364,373000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62309993
+Izmir,Volkswagen,Golf,2006,244824,311000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38963748
+Izmir,Renault,Clio,2008,238215,287000,İzmir,Çiğli,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99604847
+Izmir,Fiat,Albea,2010,369418,257000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 354000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43487318
+Izmir,Renault,Clio,2008,207265,376000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23913221
+Izmir,Renault,Megane,2011,295562,336000,İzmir,Torbalı,Benzin,Otomatik,Tramer Kaydı : 84000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84689352
+Izmir,Ford,Focus,2012,290339,427000,İzmir,Bayraklı,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 117000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13948999
+Izmir,Renault,Clio,2010,221672,315000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39818481
+Izmir,Volkswagen,Polo,2012,249673,386000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30103380
+Izmir,Opel,Astra,2014,121917,440000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55685950
+Izmir,Hyundai,Getz,2009,203824,321000,İzmir,Gaziemir,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87040066
+Izmir,Opel,Astra,2013,264820,452000,İzmir,Bayraklı,Benzin & LPG,Otomatik,Tramer Kaydı : 40000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75261440
+Izmir,Fiat,Doblo,2004,368396,175000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93160277
+Izmir,Opel,Astra,2014,149198,413000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51610093
+Izmir,Volkswagen,Polo,2015,183479,493000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73335583
+Izmir,Fiat,Doblo,2016,133238,493000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75192569
+Izmir,Fiat,Albea,2007,187191,205000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89205117
+Izmir,Opel,Astra,2015,136967,492000,İzmir,Gaziemir,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76943510
+Izmir,Opel,Corsa,2006,355042,291000,İzmir,Bayraklı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69179671
+Izmir,Ford,Fiesta,2010,270429,329000,İzmir,Karabağlar,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59052967
+Izmir,Renault,Clio,2006,304542,309000,İzmir,Karşıyaka,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44781739
+Izmir,Opel,Astra,2015,189752,486000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28484786
+Izmir,Volkswagen,Polo,2012,207434,414000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41009578
+Izmir,Honda,Civic,2008,222669,274000,İzmir,Menemen,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37259221
+Izmir,Hyundai,Accent,2008,332320,320000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 358000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57028126
+Izmir,Toyota,Corolla,2003,320094,206000,İzmir,Menemen,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/97011604
+Izmir,Renault,Clio,2012,201872,487000,İzmir,Menemen,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44888544
+Izmir,Hyundai,Accent,2003,420996,179000,İzmir,Menemen,Dizel,Otomatik,Tramer Kaydı : 85000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94228540
+Izmir,Hyundai,Accent,2015,222219,419000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72246732
+Izmir,Opel,Astra,2013,259082,488000,İzmir,Konak,Benzin,Manuel,Tramer Kaydı : 77000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48306886
+Izmir,Opel,Corsa,2007,214363,299000,İzmir,Bayraklı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18740965
+Izmir,Peugeot,206,2009,247544,286000,İzmir,Gaziemir,Benzin,Manuel,Tramer Kaydı : 20000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27167744
+Izmir,Renault,Clio,2009,216162,308000,İzmir,Çiğli,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/85999339
+Izmir,Ford,Fiesta,2012,247057,376000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43590849
+Izmir,Opel,Astra,2012,219211,395000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95610183
+Izmir,Ford,Focus,2012,286418,370000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57203892
+Izmir,Renault,Clio,2009,242155,350000,İzmir,Bornova,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28696595
+Izmir,Opel,Astra,2010,265049,342000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72321887
+Izmir,Renault,Megane,2009,292473,273000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18560678
+Izmir,Toyota,Corolla,2009,175568,430000,İzmir,Menemen,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 318000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89970531
+Izmir,Hyundai,Accent,2011,162307,390000,İzmir,Çiğli,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53585900
+Izmir,Ford,Focus,2014,138845,456000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31233518
+Izmir,Renault,Clio,2010,290289,327000,İzmir,Gaziemir,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23631990
+Izmir,Ford,Fiesta,2013,136252,525000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 203000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/70233274
+Izmir,Ford,Focus,2012,300672,426000,İzmir,Gaziemir,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54650493
+Izmir,Ford,Fiesta,2005,283402,223000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40670879
+Izmir,Renault,Megane,2012,273133,435000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66871125
+Izmir,Renault,Clio,2010,227380,384000,İzmir,Torbalı,Benzin,Manuel,Tramer Kaydı : 82000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24378180
+Izmir,Peugeot,206,2005,255346,228000,İzmir,Çiğli,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20028312
+Izmir,Renault,Clio,2013,210527,424000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44905593
+Izmir,Peugeot,206,2012,260946,534000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32871586
+Izmir,Ford,Focus,2013,259608,475000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18811708
+Izmir,Renault,Megane,2015,218629,544000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48956757
+Izmir,Ford,Focus,2007,262532,230000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25032629
+Izmir,Volkswagen,Polo,2012,152903,492000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88822551
+Izmir,Hyundai,Accent,2011,125160,490000,İzmir,Konak,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 189000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19345281
+Izmir,Renault,Symbol,2013,206477,432000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73387456
+Izmir,Fiat,Albea,2009,237866,263000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68578606
+Izmir,Hyundai,Accent,2011,203498,379000,İzmir,Karabağlar,Benzin & LPG,Manuel,Tramer Kaydı : 60000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94884722
+Izmir,Hyundai,Accent,2003,304064,156000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61274825
+Izmir,Ford,Focus,2010,273893,360000,İzmir,Buca,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54242079
+Izmir,Honda,Civic,2006,310766,287000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57481842
+Izmir,Volkswagen,Polo,2011,343324,454000,İzmir,Bornova,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50260450
+Izmir,Renault,Clio,2005,296645,215000,İzmir,Karşıyaka,Dizel,Manuel,Tramer Kaydı : 85000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96094182
+Izmir,Hyundai,Accent,2014,246717,452000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87748420
+Izmir,Renault,Clio,2011,215564,391000,İzmir,Menemen,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34290438
+Izmir,Hyundai,Accent,2005,344322,303000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73278339
+Izmir,Ford,Focus,2009,253831,419000,İzmir,Buca,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56050899
+Izmir,Toyota,Corolla,2012,259918,301000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 309000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34785419
+Izmir,Hyundai,Accent,2006,328957,216000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 197000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14699139
+Izmir,Hyundai,Accent,2011,227452,457000,İzmir,Karabağlar,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33896536
+Izmir,Renault,Symbol,2009,247164,239000,İzmir,Gaziemir,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31939417
+Izmir,Toyota,Corolla,2008,303832,431000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38646853
+Izmir,Renault,Clio,2012,255751,397000,İzmir,Torbalı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36901856
+Izmir,Renault,Symbol,2011,134805,437000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 177000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10017032
+Izmir,Dacia,Sandero,2010,253462,337000,İzmir,Çiğli,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24687956
+Izmir,Fiat,Albea,2012,218690,384000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25662051
+Izmir,Renault,Clio,2012,162446,339000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52389443
+Izmir,Renault,Megane,2012,258345,534000,İzmir,Menemen,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11892259
+Izmir,Renault,Symbol,2008,266347,277000,İzmir,Torbalı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22881838
+Izmir,Renault,Clio,2014,116308,562000,İzmir,Çiğli,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26467942
+Izmir,Renault,Megane,2009,247128,361000,İzmir,Gaziemir,Benzin & LPG,Manuel,Tramer Kaydı : 41000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35512250
+Izmir,Fiat,Albea,2009,259394,231000,İzmir,Buca,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 151000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11779309
+Izmir,Volkswagen,Golf,2012,150437,478000,İzmir,Bornova,Dizel,Manuel,Tramer Kaydı : 90000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41346923
+Izmir,Renault,Clio,2008,249998,455000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 374000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31281752
+Izmir,Renault,Clio,2011,267715,328000,İzmir,Çiğli,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68846295
+Izmir,Peugeot,206,2007,272166,274000,İzmir,Bayraklı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51962888
+Izmir,Dacia,Sandero,2012,291464,480000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 258000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11761554
+Izmir,Hyundai,Getz,2006,188238,208000,İzmir,Torbalı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14456992
+Izmir,Renault,Megane,2008,366749,353000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52496446
+Izmir,Renault,Megane,2007,254970,385000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58215465
+Izmir,Ford,Fiesta,2007,278557,275000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48393828
+Izmir,Volkswagen,Golf,2008,270813,394000,İzmir,Buca,Dizel,Manuel,Tramer Kaydı : 9000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63362740
+Izmir,Renault,Clio,2003,446615,216000,İzmir,Bornova,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73065037
+Izmir,Toyota,Corolla,2012,228165,287000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19469440
+Izmir,Renault,Megane,2009,216773,292000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20256231
+Izmir,Ford,Fiesta,2013,278438,432000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92660930
+Izmir,Dacia,Sandero,2017,189170,535000,İzmir,Karşıyaka,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74671003
+Izmir,Toyota,Corolla,2009,293181,315000,İzmir,Gaziemir,Benzin & LPG,Otomatik,Tramer Kaydı : 56000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40244760
+Izmir,Honda,Civic,2006,350071,257000,İzmir,Bayraklı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58971887
+Izmir,Ford,Focus,2012,302731,424000,İzmir,Bayraklı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26436477
+Izmir,Fiat,Linea,2014,221048,516000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96171961
+Izmir,Opel,Astra,2011,171482,402000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32937367
+Izmir,Fiat,Albea,2012,138622,366000,İzmir,Buca,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41195569
+Izmir,Ford,Focus,2009,183538,269000,İzmir,Karşıyaka,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 210000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24885330
+Izmir,Opel,Corsa,2015,70746,564000,İzmir,Bornova,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48253754
+Izmir,Renault,Clio,2014,92615,452000,İzmir,Bornova,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18637056
+Izmir,Toyota,Corolla,2005,323289,201000,İzmir,Konak,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46573922
+Izmir,Ford,Focus,2010,298549,313000,İzmir,Bornova,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75549241
+Izmir,Renault,Symbol,2013,210486,340000,İzmir,Karabağlar,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25436161
+Izmir,Hyundai,Accent,2013,123280,487000,İzmir,Buca,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50569733
+Izmir,Hyundai,Accent,2007,231296,266000,İzmir,Konak,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16860962
+Izmir,Renault,Clio,2006,226395,235000,İzmir,Konak,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53271415
+Antalya,Volkswagen,Polo,2004,223481,262000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84674326
+Antalya,Ford,Focus,2008,302080,385000,Antalya,Serik,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86610763
+Antalya,Renault,Clio,2004,251607,227000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49781899
+Antalya,Hyundai,Accent,2011,255650,287000,Antalya,Serik,Dizel,Manuel,Tramer Kaydı : 84000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33234610
+Antalya,Opel,Astra,2005,195810,192000,Antalya,Muratpaşa,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38850713
+Antalya,Ford,Fiesta,2008,254336,406000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12855644
+Antalya,Renault,Clio,2009,243496,304000,Antalya,Manavgat,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22629846
+Antalya,Renault,Megane,2010,225820,345000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48871026
+Antalya,Renault,Clio,2006,330787,263000,Antalya,Kepez,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88318197
+Antalya,Fiat,Doblo,2011,297328,336000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86996019
+Antalya,Hyundai,Accent,2008,267356,263000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62434003
+Antalya,Hyundai,Accent,2013,267605,459000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89108297
+Antalya,Honda,Civic,2010,232239,337000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76571093
+Antalya,Ford,Focus,2013,167749,491000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90894782
+Antalya,Ford,Focus,2013,137632,502000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23736899
+Antalya,Fiat,Albea,2011,233484,357000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94495037
+Antalya,Ford,Fiesta,2011,268647,408000,Antalya,Konyaaltı,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 253000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13099120
+Antalya,Fiat,Doblo,2014,242689,445000,Antalya,Kepez,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27970237
+Antalya,Peugeot,301,2013,250105,433000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34906517
+Antalya,Renault,Clio,2007,276382,209000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30015853
+Antalya,Renault,Megane,2007,309020,341000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39771791
+Antalya,Opel,Corsa,2006,224177,259000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 293000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64594623
+Antalya,Opel,Corsa,2002,337414,166000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40011904
+Antalya,Toyota,Corolla,2014,183263,552000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49610308
+Antalya,Renault,Clio,2007,271563,305000,Antalya,Döşemealtı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 147000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82663341
+Antalya,Fiat,Doblo,2009,310894,279000,Antalya,Manavgat,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31781248
+Antalya,Fiat,Linea,2016,130959,475000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35154198
+Antalya,Fiat,Doblo,2012,240451,368000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 173000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52286098
+Antalya,Ford,Fiesta,2014,253267,413000,Antalya,Side,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68718050
+Antalya,Renault,Clio,2009,333200,317000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35668288
+Antalya,Opel,Astra,2012,262045,329000,Antalya,Aksu,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54542769
+Antalya,Renault,Clio,2006,281815,257000,Antalya,Alanya,Benzin & LPG,Manuel,Tramer Kaydı : 10000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61654012
+Antalya,Opel,Astra,2010,231605,352000,Antalya,Kepez,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 325000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77443645
+Antalya,Hyundai,Getz,2010,255509,306000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28941786
+Antalya,Renault,Symbol,2012,233498,444000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/32792008
+Antalya,Hyundai,Accent,2009,380887,257000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80441648
+Antalya,Hyundai,Accent,2008,250517,306000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89482670
+Antalya,Ford,Fiesta,2013,236507,409000,Antalya,Manavgat,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18177468
+Antalya,Hyundai,Accent,2009,305962,287000,Antalya,Kepez,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28173004
+Antalya,Dacia,Sandero,2011,334434,305000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 97000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58576356
+Antalya,Renault,Symbol,2008,223600,217000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27292209
+Antalya,Ford,Focus,2015,235227,528000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28856556
+Antalya,Renault,Clio,2012,230839,425000,Antalya,Serik,Dizel,Otomatik,Tramer Kaydı : 67000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42318829
+Antalya,Dacia,Sandero,2011,186492,393000,Antalya,Alanya,Benzin & LPG,Manuel,Tramer Kaydı : 8000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51545040
+Antalya,Renault,Symbol,2014,138425,464000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96865764
+Antalya,Hyundai,Accent,2010,199583,480000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18324669
+Antalya,Ford,Fiesta,2011,247482,404000,Antalya,Kepez,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94982694
+Antalya,Opel,Astra,2003,342840,171000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12466892
+Antalya,Honda,Civic,2009,227948,251000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87928884
+Antalya,Honda,Civic,2002,406485,149000,Antalya,Konyaaltı,Hibrit,Manuel,Tramer Kaydı : 66000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11115396
+Antalya,Renault,Clio,2011,228161,531000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 397000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81691034
+Antalya,Renault,Megane,2014,139669,486000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55931625
+Antalya,Renault,Symbol,2009,313794,362000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21669390
+Antalya,Volkswagen,Golf,2013,242572,480000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63306810
+Antalya,Toyota,Corolla,2011,284142,402000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80104418
+Antalya,Hyundai,Accent,2009,276553,270000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33907289
+Antalya,Fiat,Doblo,2011,233292,300000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Tramer Kaydı : 44000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34272597
+Antalya,Renault,Clio,2011,193701,411000,Antalya,Aksu,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 350000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43075558
+Antalya,Renault,Megane,2007,303579,228000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25492509
+Antalya,Opel,Corsa,2017,196017,459000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42556999
+Antalya,Hyundai,Accent,2008,205764,294000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 147000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63507740
+Antalya,Hyundai,Accent,2013,160138,511000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38822435
+Antalya,Hyundai,Getz,2009,309252,271000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52670007
+Antalya,Ford,Focus,2010,232362,394000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14967469
+Antalya,Fiat,Albea,2011,307484,356000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 349000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96322842
+Antalya,Opel,Astra,2009,267998,348000,Antalya,Side,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74770677
+Antalya,Fiat,Albea,2010,195831,308000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31828547
+Antalya,Fiat,Linea,2011,213904,257000,Antalya,Kepez,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38011848
+Antalya,Volkswagen,Golf,2009,296041,291000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88974844
+Antalya,Renault,Clio,2007,287850,262000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19217049
+Antalya,Renault,Symbol,2007,273326,228000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33008298
+Antalya,Renault,Symbol,2013,234764,415000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59816098
+Antalya,Volkswagen,Polo,2010,276743,338000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99618094
+Antalya,Hyundai,Getz,2010,186760,284000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57327253
+Antalya,Volkswagen,Polo,2009,172007,379000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/68983128
+Antalya,Ford,Focus,2011,222510,390000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59926032
+Antalya,Fiat,Albea,2009,250278,355000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21869977
+Antalya,Renault,Clio,2015,211524,536000,Antalya,Konyaaltı,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26385660
+Antalya,Renault,Symbol,2007,297241,335000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94423312
+Antalya,Hyundai,Accent,2002,312535,162000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81427416
+Antalya,Renault,Clio,2014,284077,494000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27297205
+Antalya,Opel,Astra,2005,282583,272000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 215000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41730510
+Antalya,Renault,Symbol,2013,262425,452000,Antalya,Alanya,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52245529
+Antalya,Peugeot,301,2013,197038,446000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96117878
+Antalya,Fiat,Linea,2010,281227,281000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 139000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50196244
+Antalya,Toyota,Corolla,2012,147459,469000,Antalya,Side,Benzin & LPG,Manuel,Tramer Kaydı : 8000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50989746
+Antalya,Renault,Megane,2013,221918,448000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20455138
+Antalya,Fiat,Albea,2010,176094,346000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 162000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42147636
+Antalya,Toyota,Corolla,2008,268982,336000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99815737
+Antalya,Renault,Megane,2010,187162,348000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90233525
+Antalya,Hyundai,Getz,2006,259022,252000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 300000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25579031
+Antalya,Renault,Symbol,2007,227898,255000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72578418
+Antalya,Fiat,Albea,2009,329903,329000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26329052
+Antalya,Opel,Astra,2011,221579,460000,Antalya,Side,Benzin & LPG,Manuel,Tramer Kaydı : 29000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14007119
+Antalya,Opel,Astra,2013,151004,426000,Antalya,Serik,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78227894
+Antalya,Volkswagen,Polo,2010,262609,474000,Antalya,Döşemealtı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48870327
+Antalya,Opel,Astra,2009,237088,271000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 127000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66172761
+Antalya,Honda,Civic,2012,260338,360000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55357355
+Antalya,Hyundai,Getz,2009,315453,275000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39436734
+Antalya,Volkswagen,Golf,2007,278969,290000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26708632
+Antalya,Renault,Clio,2007,386460,262000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 163000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40026021
+Antalya,Renault,Megane,2011,162054,489000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24935240
+Antalya,Opel,Astra,2012,235865,435000,Antalya,Döşemealtı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21697638
+Antalya,Fiat,Albea,2009,208040,258000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34010326
+Antalya,Fiat,Albea,2009,270428,393000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13307708
+Antalya,Renault,Clio,2011,320250,394000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 197000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75771337
+Antalya,Fiat,Linea,2013,79841,459000,Antalya,Serik,Dizel,Manuel,Tramer Kaydı : 29000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88059193
+Antalya,Fiat,Linea,2009,273002,377000,Antalya,Döşemealtı,Dizel,Manuel,Tramer Kaydı : 71000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58570127
+Antalya,Fiat,Linea,2013,165141,593000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48063035
+Antalya,Volkswagen,Golf,2011,235852,539000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59659438
+Antalya,Ford,Focus,2006,336421,277000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 116000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59799760
+Antalya,Hyundai,Getz,2010,180097,294000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15278087
+Antalya,Ford,Focus,2014,178545,483000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34612245
+Antalya,Hyundai,Accent,2006,245241,260000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64208019
+Antalya,Fiat,Albea,2012,229111,363000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 365000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25555082
+Antalya,Renault,Symbol,2013,168780,386000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 342000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98888093
+Antalya,Opel,Astra,2009,219915,317000,Antalya,Konyaaltı,Dizel,Manuel,Tramer Kaydı : 81000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53230295
+Antalya,Toyota,Corolla,2016,111481,570000,Antalya,Muratpaşa,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95700224
+Antalya,Fiat,Doblo,2011,196146,369000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63859068
+Antalya,Peugeot,206,2010,186023,271000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Tramer Kaydı : 30000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33868603
+Antalya,Ford,Fiesta,2013,192417,402000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84911848
+Antalya,Toyota,Corolla,2008,153332,383000,Antalya,Alanya,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22213478
+Antalya,Renault,Clio,2011,307726,327000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95327696
+Antalya,Ford,Focus,2007,168711,219000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 202000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44242136
+Antalya,Dacia,Sandero,2015,77987,594000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58141192
+Antalya,Ford,Fiesta,2017,145296,569000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53805507
+Antalya,Toyota,Corolla,2009,246585,380000,Antalya,Muratpaşa,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11298691
+Antalya,Hyundai,Accent,2006,318239,242000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67193456
+Antalya,Volkswagen,Golf,2009,208829,344000,Antalya,Alanya,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31890941
+Antalya,Renault,Symbol,2012,199539,391000,Antalya,Manavgat,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38782236
+Antalya,Fiat,Doblo,2009,240741,366000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 219000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12561423
+Antalya,Renault,Symbol,2011,199383,384000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98352541
+Antalya,Fiat,Linea,2007,305613,230000,Antalya,Konyaaltı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61822199
+Antalya,Peugeot,301,2013,159831,521000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87201795
+Antalya,Volkswagen,Polo,2009,207743,378000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42551389
+Antalya,Hyundai,Accent,2011,260215,347000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71370367
+Antalya,Fiat,Doblo,2013,215204,524000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55846686
+Antalya,Peugeot,206,2008,313987,272000,Antalya,Kepez,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17659089
+Antalya,Renault,Clio,2015,172541,550000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45274017
+Antalya,Ford,Fiesta,2012,171201,511000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23938794
+Antalya,Fiat,Albea,2009,212892,275000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30621756
+Antalya,Opel,Astra,2014,167392,566000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72961442
+Antalya,Renault,Megane,2012,138270,449000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 190000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46711907
+Antalya,Honda,Civic,2010,212903,382000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48719276
+Antalya,Dacia,Sandero,2009,248288,300000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24176687
+Antalya,Opel,Astra,2012,187111,593000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17325100
+Antalya,Fiat,Doblo,2014,166620,382000,Antalya,Kepez,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99893260
+Antalya,Renault,Clio,2012,234964,344000,Antalya,Manavgat,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 257000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87771690
+Antalya,Fiat,Linea,2010,319593,292000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43205131
+Antalya,Renault,Clio,2014,260102,505000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44288592
+Antalya,Hyundai,Accent,2012,162377,431000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34796401
+Antalya,Ford,Fiesta,2009,305137,331000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Tramer Kaydı : 12000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46564737
+Antalya,Renault,Symbol,2007,283060,254000,Antalya,Serik,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54025355
+Antalya,Renault,Megane,2016,281778,576000,Antalya,Aksu,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 223000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29054090
+Antalya,Renault,Symbol,2007,239478,277000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/70009228
+Antalya,Opel,Astra,2007,274289,270000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74079677
+Antalya,Renault,Symbol,2006,281270,300000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28434486
+Antalya,Opel,Astra,2014,121226,492000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37822377
+Antalya,Volkswagen,Polo,2009,271723,289000,Antalya,Side,Dizel,Manuel,Tramer Kaydı : 65000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61948962
+Antalya,Ford,Fiesta,2005,419765,154000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12333755
+Antalya,Renault,Clio,2008,290404,232000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26742712
+Antalya,Toyota,Corolla,2010,216972,432000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73370571
+Antalya,Hyundai,Accent,2016,198033,417000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69423526
+Antalya,Renault,Clio,2011,231845,387000,Antalya,Döşemealtı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31695215
+Antalya,Fiat,Albea,2008,182697,283000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34221758
+Antalya,Honda,Civic,2001,381928,177000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46681369
+Antalya,Fiat,Linea,2011,141784,395000,Antalya,Kemer,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39299231
+Antalya,Peugeot,206,2006,333021,203000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51818837
+Antalya,Renault,Clio,2005,424175,216000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49149264
+Antalya,Ford,Fiesta,2012,254014,440000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84037334
+Antalya,Dacia,Sandero,2008,272508,247000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36676769
+Antalya,Fiat,Doblo,2011,245775,446000,Antalya,Serik,Benzin & LPG,Manuel,Tramer Kaydı : 59000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50912276
+Antalya,Honda,Civic,2008,182981,249000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38698813
+Antalya,Opel,Astra,2005,323955,288000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21619327
+Antalya,Peugeot,301,2014,192789,385000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 182000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36020700
+Antalya,Fiat,Doblo,2010,324297,321000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30289916
+Antalya,Opel,Corsa,2011,282005,359000,Antalya,Kepez,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64274083
+Antalya,Honda,Civic,2011,186729,482000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/95596697
+Antalya,Volkswagen,Polo,2011,203636,423000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67999745
+Antalya,Ford,Focus,2008,356597,252000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25096845
+Antalya,Renault,Clio,2013,253716,323000,Antalya,Muratpaşa,Dizel,Manuel,Tramer Kaydı : 52000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27398519
+Antalya,Ford,Focus,2015,164957,460000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53495353
+Antalya,Renault,Clio,2012,226077,571000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66032545
+Antalya,Renault,Symbol,2011,153471,374000,Antalya,Aksu,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/70499306
+Antalya,Renault,Clio,2012,248085,398000,Antalya,Konyaaltı,Dizel,Otomatik,Tramer Kaydı : 60000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76975514
+Antalya,Peugeot,301,2016,119141,471000,Antalya,Kepez,Hibrit,Manuel,Tramer Kaydı : 89000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73288099
+Antalya,Renault,Megane,2012,171559,445000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54576529
+Antalya,Volkswagen,Polo,2008,269532,302000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82529170
+Antalya,Hyundai,Accent,2014,238723,517000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61232579
+Antalya,Hyundai,Getz,2008,201580,259000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84248380
+Antalya,Opel,Astra,2008,276887,299000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39285629
+Antalya,Toyota,Corolla,2012,157838,455000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/91655951
+Antalya,Opel,Astra,2010,317341,398000,Antalya,Side,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55994766
+Antalya,Opel,Astra,2007,277300,244000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42502466
+Antalya,Opel,Astra,2015,206310,588000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45579612
+Antalya,Hyundai,Accent,2011,249468,317000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51728321
+Antalya,Renault,Clio,2014,246412,487000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52071747
+Antalya,Dacia,Sandero,2013,141166,415000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67288043
+Antalya,Renault,Clio,2009,238988,260000,Antalya,Aksu,Benzin & LPG,Manuel,Tramer Kaydı : 9000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87167326
+Antalya,Renault,Megane,2011,312627,390000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 328000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20651639
+Antalya,Opel,Corsa,2005,379633,246000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74295362
+Antalya,Fiat,Linea,2016,242321,509000,Antalya,Döşemealtı,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 373000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73118904
+Antalya,Ford,Focus,2004,205005,249000,Antalya,Serik,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62399729
+Antalya,Opel,Corsa,2010,271954,301000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/51753966
+Antalya,Hyundai,Accent,2008,234791,255000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76214267
+Antalya,Hyundai,Accent,2015,207850,556000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30833612
+Antalya,Renault,Megane,2012,155061,501000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 314000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67423555
+Antalya,Opel,Corsa,2008,337742,189000,Antalya,Kepez,Dizel,Manuel,Tramer Kaydı : 66000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87231650
+Antalya,Renault,Clio,2013,111256,471000,Antalya,Side,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11669673
+Antalya,Ford,Focus,2010,311155,350000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88374433
+Antalya,Volkswagen,Golf,2012,256469,552000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/94604546
+Antalya,Dacia,Sandero,2013,194851,447000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84539559
+Antalya,Hyundai,Getz,2010,176581,386000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/97148936
+Antalya,Renault,Megane,2006,280146,278000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/57846007
+Antalya,Renault,Symbol,2013,225726,425000,Antalya,Manavgat,Dizel,Manuel,Tramer Kaydı : 65000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99250381
+Antalya,Hyundai,Accent,2017,207951,503000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77951114
+Antalya,Fiat,Doblo,2011,267471,349000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49506971
+Antalya,Fiat,Albea,2011,227796,370000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73510735
+Antalya,Dacia,Sandero,2009,280422,272000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43680720
+Antalya,Renault,Clio,2007,279067,253000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67674121
+Antalya,Peugeot,206,2008,192095,296000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98324782
+Antalya,Ford,Focus,2010,235692,313000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/77007982
+Antalya,Renault,Clio,2014,96596,581000,Antalya,Aksu,Benzin & LPG,Manuel,Tramer Kaydı : 36000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75942643
+Antalya,Renault,Symbol,2012,164211,376000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69573344
+Antalya,Volkswagen,Golf,2010,236522,465000,Antalya,Alanya,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73715847
+Antalya,Fiat,Linea,2014,180598,466000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37127171
+Antalya,Renault,Megane,2015,161068,578000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50431514
+Antalya,Renault,Clio,2015,318256,388000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48797740
+Antalya,Fiat,Doblo,2012,145868,381000,Antalya,Muratpaşa,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98931899
+Antalya,Renault,Symbol,2010,285090,285000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63562375
+Antalya,Opel,Astra,2016,135129,594000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46545941
+Antalya,Renault,Clio,2011,201654,357000,Antalya,Side,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 212000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20709420
+Antalya,Volkswagen,Polo,2012,168961,469000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/62889621
+Antalya,Ford,Focus,2008,229459,377000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Tramer Kaydı : 46000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81325637
+Antalya,Ford,Focus,2011,276906,363000,Antalya,Manavgat,Dizel,Otomatik,Tramer Kaydı : 42000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22091239
+Antalya,Toyota,Corolla,2007,252379,329000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87174299
+Antalya,Fiat,Linea,2012,153254,351000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65653872
+Antalya,Renault,Clio,2010,160149,399000,Antalya,Serik,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/63745441
+Antalya,Fiat,Linea,2007,325725,251000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 395000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65213516
+Antalya,Renault,Megane,2010,271454,274000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26708455
+Antalya,Volkswagen,Polo,2011,183095,376000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47873715
+Antalya,Dacia,Sandero,2013,293933,552000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12891823
+Antalya,Dacia,Sandero,2010,297756,429000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/66503309
+Antalya,Ford,Focus,2009,303215,316000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/83041017
+Antalya,Fiat,Albea,2012,177076,383000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34262454
+Antalya,Renault,Clio,2014,184223,362000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60064533
+Antalya,Renault,Clio,2010,272316,221000,Antalya,Kepez,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 102000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98625445
+Antalya,Dacia,Sandero,2013,278757,370000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89345925
+Antalya,Fiat,Albea,2006,295419,302000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80915238
+Antalya,Fiat,Linea,2012,169676,420000,Antalya,Döşemealtı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56926302
+Antalya,Renault,Symbol,2016,191252,489000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71367747
+Antalya,Renault,Clio,2006,376824,170000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35557076
+Antalya,Fiat,Albea,2009,154701,330000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72504598
+Antalya,Ford,Focus,2009,250238,257000,Antalya,Kemer,Hibrit,Manuel,Tramer Kaydı : 55000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59982521
+Antalya,Volkswagen,Golf,2009,262657,339000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13982106
+Antalya,Ford,Focus,2012,255391,415000,Antalya,Aksu,Benzin,Manuel,Tramer Kaydı : 37000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81292625
+Antalya,Renault,Symbol,2012,227323,415000,Antalya,Döşemealtı,Benzin,Manuel,Tramer Kaydı : 9000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35775187
+Antalya,Fiat,Linea,2007,345357,242000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56180264
+Antalya,Fiat,Linea,2010,261291,283000,Antalya,Döşemealtı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23207794
+Antalya,Renault,Megane,2013,82787,488000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82559816
+Antalya,Opel,Astra,2008,293763,291000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28174598
+Antalya,Toyota,Corolla,2010,266987,496000,Antalya,Döşemealtı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82975758
+Antalya,Fiat,Albea,2006,309761,198000,Antalya,Konyaaltı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 253000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36098598
+Antalya,Volkswagen,Polo,2012,209159,375000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87489934
+Antalya,Opel,Astra,2006,313814,207000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40732588
+Antalya,Honda,Civic,2009,244756,309000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 316000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58461098
+Antalya,Fiat,Linea,2011,343223,451000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11027099
+Antalya,Opel,Corsa,2010,235233,344000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 273000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69114219
+Antalya,Renault,Clio,2006,264864,224000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74216081
+Antalya,Hyundai,Accent,2010,236593,365000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88721087
+Antalya,Renault,Clio,2010,239726,403000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84163969
+Antalya,Hyundai,Accent,2009,209021,342000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18674077
+Antalya,Renault,Megane,2003,362051,174000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64205764
+Antalya,Hyundai,Getz,2011,234754,259000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/16718606
+Antalya,Fiat,Albea,2005,336647,242000,Antalya,Kemer,Dizel,Otomatik,Tramer Kaydı : 85000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59089357
+Antalya,Opel,Astra,2012,246161,342000,Antalya,Konyaaltı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23954179
+Antalya,Opel,Astra,2008,278840,289000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75156833
+Antalya,Fiat,Linea,2014,286991,441000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61949764
+Antalya,Ford,Fiesta,2009,312545,354000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14774801
+Antalya,Hyundai,Accent,2013,45000,597000,Antalya,Döşemealtı,Benzin & LPG,Otomatik,Tramer Kaydı : 31000 TL,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99524460
+Antalya,Hyundai,Getz,2011,226067,365000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30685084
+Antalya,Renault,Clio,2013,168274,523000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69414934
+Antalya,Ford,Focus,2009,147967,305000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81790334
+Antalya,Renault,Megane,2011,206946,400000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10925193
+Antalya,Fiat,Doblo,2011,233300,352000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/15227042
+Antalya,Opel,Corsa,2006,258662,267000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/72527703
+Antalya,Hyundai,Accent,2015,183406,470000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31533677
+Antalya,Fiat,Albea,2011,286144,352000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 231000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65993776
+Antalya,Volkswagen,Polo,2006,313846,265000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61285782
+Antalya,Peugeot,206,2008,288763,265000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25044343
+Antalya,Ford,Focus,2013,201448,547000,Antalya,Muratpaşa,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24138483
+Antalya,Renault,Symbol,2013,178253,335000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98977189
+Antalya,Ford,Fiesta,2011,143557,325000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31629843
+Antalya,Fiat,Linea,2016,218564,449000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74423184
+Antalya,Renault,Symbol,2012,173055,382000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35688705
+Antalya,Dacia,Sandero,2009,187251,236000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22399897
+Antalya,Renault,Clio,2013,291445,514000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82034787
+Antalya,Fiat,Albea,2007,238949,256000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80313409
+Antalya,Volkswagen,Golf,2010,264278,321000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43509074
+Antalya,Peugeot,206,2010,279787,301000,Antalya,Konyaaltı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46199870
+Antalya,Fiat,Albea,2010,340722,303000,Antalya,Serik,Benzin,Manuel,Tramer Kaydı : 9000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75839663
+Antalya,Renault,Megane,2012,166631,371000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60587324
+Antalya,Volkswagen,Golf,2008,338888,263000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22565688
+Antalya,Hyundai,Getz,2009,230514,280000,Antalya,Serik,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76231554
+Antalya,Volkswagen,Polo,2014,170453,430000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58653398
+Antalya,Peugeot,301,2013,239774,495000,Antalya,Kemer,Dizel,Manuel,Tramer Kaydı : 17000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79658350
+Antalya,Fiat,Albea,2010,265187,403000,Antalya,Kepez,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11953154
+Antalya,Fiat,Linea,2008,180489,311000,Antalya,Kepez,Benzin & LPG,Manuel,Tramer Kaydı : 42000 TL,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86596444
+Antalya,Renault,Clio,2007,310799,239000,Antalya,Döşemealtı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87974562
+Antalya,Hyundai,Accent,2010,273484,327000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76336805
+Antalya,Renault,Clio,2010,239590,333000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53909247
+Antalya,Fiat,Albea,2010,233123,383000,Antalya,Aksu,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 278000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78497571
+Antalya,Opel,Astra,2012,226642,562000,Antalya,Aksu,Benzin,Manuel,Tramer Kaydı : 70000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55133311
+Antalya,Volkswagen,Polo,2006,346491,299000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/20957196
+Antalya,Opel,Astra,2016,201622,589000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39235978
+Antalya,Ford,Fiesta,2010,291753,277000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29916363
+Antalya,Volkswagen,Polo,2011,328794,421000,Antalya,Serik,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36303332
+Antalya,Renault,Clio,2011,137441,468000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78516762
+Antalya,Hyundai,Accent,2013,310727,360000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93404180
+Antalya,Hyundai,Getz,2009,237651,293000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67059656
+Antalya,Ford,Fiesta,2011,292606,431000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14944022
+Antalya,Hyundai,Accent,2009,232008,288000,Antalya,Manavgat,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55323772
+Antalya,Volkswagen,Polo,2013,242798,399000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71614198
+Antalya,Volkswagen,Golf,2006,324285,223000,Antalya,Aksu,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39156293
+Antalya,Peugeot,206,2010,334513,393000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/93524137
+Antalya,Opel,Corsa,2007,248246,229000,Antalya,Aksu,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42971665
+Antalya,Renault,Clio,2006,399696,280000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35436166
+Antalya,Hyundai,Accent,2012,200918,379000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 95000 TL,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35984670
+Antalya,Ford,Fiesta,2011,334856,359000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Tramer Kaydı : 23000 TL,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81351639
+Antalya,Opel,Astra,2008,243915,329000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35570744
+Antalya,Fiat,Doblo,2015,228518,526000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22933652
+Antalya,Peugeot,301,2013,178684,387000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99704995
+Antalya,Renault,Clio,2009,365969,263000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90079793
+Antalya,Renault,Symbol,2014,281714,473000,Antalya,Kepez,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23978399
+Antalya,Opel,Corsa,2007,309735,234000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/47872473
+Antalya,Hyundai,Getz,2008,269564,238000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48090264
+Antalya,Opel,Corsa,2011,207284,373000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19419949
+Antalya,Opel,Astra,2006,322561,247000,Antalya,Alanya,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46236505
+Antalya,Hyundai,Accent,2013,196177,486000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74065448
+Antalya,Ford,Focus,2001,380983,194000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27656360
+Antalya,Fiat,Linea,2007,263025,254000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39349352
+Antalya,Ford,Fiesta,2007,232527,324000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86677848
+Antalya,Ford,Focus,2012,251993,483000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11176108
+Antalya,Fiat,Albea,2007,254686,230000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86757192
+Antalya,Ford,Fiesta,2012,222667,387000,Antalya,Kemer,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 261000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75572715
+Antalya,Hyundai,Getz,2010,236890,334000,Antalya,Döşemealtı,Benzin,Manuel,Tramer Kaydı : 86000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28166667
+Antalya,Honda,Civic,2011,116492,459000,Antalya,Manavgat,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 145000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26008436
+Antalya,Renault,Clio,2014,200735,499000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79049067
+Antalya,Fiat,Albea,2009,232747,287000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89550085
+Antalya,Renault,Symbol,2009,351001,344000,Antalya,Alanya,Benzin & LPG,Manuel,Tramer Kaydı : 38000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65108444
+Antalya,Volkswagen,Polo,2005,293838,245000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75309399
+Antalya,Fiat,Doblo,2016,137554,511000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 312000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69647845
+Antalya,Renault,Megane,2017,248765,583000,Antalya,Side,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65477381
+Antalya,Hyundai,Getz,2006,327017,216000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36199344
+Antalya,Renault,Clio,2011,297225,369000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99407828
+Antalya,Renault,Megane,2005,282105,333000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14446742
+Antalya,Renault,Clio,2012,163821,316000,Antalya,Kemer,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34559138
+Antalya,Hyundai,Getz,2008,205710,266000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/33552290
+Antalya,Hyundai,Accent,2009,304578,344000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54584808
+Antalya,Honda,Civic,2010,161549,487000,Antalya,Manavgat,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 240000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53974001
+Antalya,Volkswagen,Golf,2011,256393,398000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 318000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10114473
+Antalya,Fiat,Linea,2012,182990,589000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41022012
+Antalya,Renault,Clio,2010,248850,312000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/85379931
+Antalya,Opel,Astra,2011,165353,378000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30812847
+Antalya,Ford,Focus,2009,203396,341000,Antalya,Muratpaşa,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52731373
+Antalya,Fiat,Linea,2012,146898,366000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96284935
+Antalya,Renault,Clio,2013,281108,407000,Antalya,Aksu,Dizel,Manuel,Tramer Kaydı : 62000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35389156
+Antalya,Ford,Focus,2009,188465,416000,Antalya,Serik,Benzin,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 261000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/52126884
+Antalya,Dacia,Sandero,2011,246232,339000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/42781876
+Antalya,Renault,Symbol,2015,129878,539000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60458471
+Antalya,Renault,Clio,2008,266161,234000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56719881
+Antalya,Fiat,Albea,2007,399836,204000,Antalya,Serik,Benzin & LPG,Otomatik,Tramer Kaydı : 39000 TL,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17287354
+Antalya,Fiat,Linea,2012,284317,361000,Antalya,Konyaaltı,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40537402
+Antalya,Renault,Megane,2003,331044,257000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84301615
+Antalya,Volkswagen,Golf,2008,240067,353000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 389000 TL,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80938856
+Antalya,Renault,Megane,2008,167340,442000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59628369
+Antalya,Fiat,Linea,2013,193827,294000,Antalya,Konyaaltı,Dizel,Manuel,Tramer Kaydı : 40000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34254889
+Antalya,Renault,Megane,2006,335759,242000,Antalya,Muratpaşa,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/79254352
+Antalya,Opel,Corsa,2009,280268,332000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 154000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31725629
+Antalya,Ford,Focus,2016,165238,516000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/83389403
+Antalya,Renault,Clio,2014,206296,417000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19011314
+Antalya,Fiat,Albea,2008,265166,233000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53588970
+Antalya,Renault,Clio,2006,295767,230000,Antalya,Serik,Dizel,Otomatik,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 232000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45305781
+Antalya,Fiat,Linea,2012,218063,407000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/10411420
+Antalya,Hyundai,Getz,2009,252263,255000,Antalya,Kemer,Benzin & LPG,Manuel,Tramer Kaydı : 33000 TL,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84098265
+Antalya,Ford,Fiesta,2011,283178,428000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84249535
+Antalya,Volkswagen,Polo,2009,239037,325000,Antalya,Serik,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58413682
+Antalya,Volkswagen,Golf,2006,296676,204000,Antalya,Konyaaltı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/71300698
+Antalya,Renault,Clio,2011,229957,440000,Antalya,Aksu,Benzin & LPG,Otomatik,Tramer Kaydı : 68000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/65382137
+Antalya,Dacia,Sandero,2012,169316,550000,Antalya,Aksu,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78396014
+Antalya,Renault,Clio,2008,317391,385000,Antalya,Serik,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18139744
+Antalya,Renault,Clio,2011,279687,300000,Antalya,Side,Dizel,Manuel,Tramer Kaydı : 55000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56246663
+Antalya,Volkswagen,Golf,2013,140114,519000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53757677
+Antalya,Honda,Civic,2012,243362,487000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80769076
+Antalya,Fiat,Doblo,2013,266192,498000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89566032
+Antalya,Fiat,Linea,2012,175439,352000,Antalya,Serik,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/60365572
+Antalya,Opel,Corsa,2004,325787,196000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,13 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/58083994
+Antalya,Ford,Focus,2007,301266,255000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Tramer Kaydı : 70000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/99379609
+Antalya,Renault,Clio,2012,201546,490000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40398900
+Antalya,Volkswagen,Polo,2010,334449,382000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67584860
+Antalya,Toyota,Corolla,2005,386825,220000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26160056
+Antalya,Renault,Megane,2006,288528,223000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49821447
+Antalya,Renault,Clio,2011,190080,337000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49431369
+Antalya,Volkswagen,Polo,2009,200615,352000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45709768
+Antalya,Fiat,Egea,2016,201866,591000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80882882
+Antalya,Renault,Clio,2004,347019,235000,Antalya,Side,Benzin & LPG,Manuel,Tramer Kaydı : 36000 TL,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/27786382
+Antalya,Ford,Focus,2013,208849,547000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13488904
+Antalya,Fiat,Albea,2011,288916,287000,Antalya,Side,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 248000 TL,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69117523
+Antalya,Renault,Symbol,2011,208584,338000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/23826005
+Antalya,Renault,Clio,2010,157574,396000,Antalya,Serik,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37640870
+Antalya,Hyundai,Getz,2008,297607,269000,Antalya,Kepez,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86712245
+Antalya,Hyundai,Accent,2012,237842,328000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21547171
+Antalya,Toyota,Corolla,2011,205842,526000,Antalya,Kemer,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/81509578
+Antalya,Renault,Symbol,2011,257288,308000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/18884892
+Antalya,Hyundai,Accent,2010,238089,352000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13201790
+Antalya,Renault,Clio,2016,157527,468000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90722676
+Antalya,Toyota,Corolla,2009,311447,420000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/38035748
+Antalya,Fiat,Doblo,2009,222592,385000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,15 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56085099
+Antalya,Volkswagen,Golf,2008,322749,395000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74168723
+Antalya,Fiat,Linea,2010,287676,329000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 228000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/17216063
+Antalya,Renault,Megane,2012,382031,346000,Antalya,Muratpaşa,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98190309
+Antalya,Renault,Clio,2005,263471,160000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76581117
+Antalya,Opel,Corsa,2005,334884,181000,Antalya,Muratpaşa,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/43914839
+Antalya,Toyota,Corolla,2013,226661,448000,Antalya,Alanya,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76835672
+Antalya,Fiat,Doblo,2009,347043,252000,Antalya,Manavgat,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41235724
+Antalya,Fiat,Linea,2013,310569,441000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 349000 TL,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/11969601
+Antalya,Renault,Clio,2012,216961,388000,Antalya,Serik,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21917338
+Antalya,Fiat,Egea,2015,217118,534000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/39913518
+Antalya,Fiat,Linea,2014,152813,401000,Antalya,Muratpaşa,Benzin,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 119000 TL,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/37014680
+Antalya,Renault,Clio,2012,277789,426000,Antalya,Side,Benzin,Manuel,Tramer Kaydı : 56000 TL,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/73416093
+Antalya,Ford,Focus,2013,192934,479000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/29720581
+Antalya,Toyota,Corolla,2009,282348,305000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/82817265
+Antalya,Hyundai,Getz,2006,338297,211000,Antalya,Side,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/40193553
+Antalya,Fiat,Doblo,2016,143640,541000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76421458
+Antalya,Renault,Symbol,2013,234954,467000,Antalya,Manavgat,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/78846065
+Antalya,Renault,Clio,2004,312781,245000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25010325
+Antalya,Volkswagen,Polo,2007,296653,366000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35310006
+Antalya,Opel,Corsa,2012,217550,423000,Antalya,Kepez,Benzin & LPG,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67351061
+Antalya,Renault,Clio,2011,330523,327000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 108000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/96370167
+Antalya,Toyota,Corolla,2007,369438,288000,Antalya,Kepez,Benzin & LPG,Manuel,Tramer Kaydı : 8000 TL,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/12381810
+Antalya,Volkswagen,Golf,2012,319416,408000,Antalya,Döşemealtı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/46493232
+Antalya,Fiat,Linea,2008,215138,259000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74383130
+Antalya,Fiat,Albea,2009,316148,313000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/21319478
+Antalya,Ford,Fiesta,2014,213714,534000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/44257055
+Antalya,Renault,Symbol,2013,200031,411000,Antalya,Konyaaltı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84931507
+Antalya,Renault,Symbol,2008,265454,324000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/89632031
+Antalya,Toyota,Corolla,2013,163716,352000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/75594430
+Antalya,Opel,Astra,2015,195146,559000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19096036
+Antalya,Renault,Megane,2006,253468,218000,Antalya,Döşemealtı,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64561425
+Antalya,Renault,Megane,2011,251316,435000,Antalya,Konyaaltı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28606154
+Antalya,Renault,Clio,2009,364323,336000,Antalya,Aksu,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35126534
+Antalya,Hyundai,Accent,2005,256319,247000,Antalya,Kepez,Benzin & LPG,Manuel,Tramer Kaydı : 54000 TL,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/48180557
+Antalya,Fiat,Albea,2003,368965,178000,Antalya,Serik,Dizel,Manuel,Tramer Kaydı : 64000 TL,1 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/36030148
+Antalya,Hyundai,Accent,2011,260298,304000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30880019
+Antalya,Opel,Astra,2009,295251,421000,Antalya,Kemer,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/28037144
+Antalya,Ford,Focus,2011,208720,362000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/30336016
+Antalya,Renault,Clio,2016,147984,590000,Antalya,Kepez,Benzin & LPG,Manuel,Tramer Kaydı : 41000 TL,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/26280022
+Antalya,Volkswagen,Golf,2010,280621,335000,Antalya,Serik,Dizel,Manuel,Tramer Kaydı : 68000 TL,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34180117
+Antalya,Ford,Focus,2014,254214,340000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92894108
+Antalya,Fiat,Linea,2010,298536,367000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41931126
+Antalya,Fiat,Albea,2011,210828,276000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88676261
+Antalya,Renault,Clio,2011,298414,311000,Antalya,Aksu,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/24684775
+Antalya,Renault,Megane,2009,235023,328000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/41781347
+Antalya,Renault,Symbol,2008,353282,318000,Antalya,Döşemealtı,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,3 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/49972561
+Antalya,Ford,Fiesta,2014,143968,433000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/69713185
+Antalya,Peugeot,301,2013,241173,492000,Antalya,Alanya,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/91018729
+Antalya,Peugeot,301,2012,268617,364000,Antalya,Kepez,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74066777
+Antalya,Opel,Corsa,2007,264096,267000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45958846
+Antalya,Ford,Focus,2010,283148,293000,Antalya,Konyaaltı,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,16 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/80024932
+Antalya,Hyundai,Accent,2013,148092,510000,Antalya,Side,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,12 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64462965
+Antalya,Ford,Focus,2005,348281,195000,Antalya,Kepez,Dizel,Manuel,Tramer Kaydı : 26000 TL,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/19926766
+Antalya,Ford,Fiesta,2007,288193,218000,Antalya,Aksu,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/56781464
+Antalya,Renault,Clio,2012,202901,433000,Antalya,Kemer,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/22573794
+Antalya,Renault,Symbol,2006,304536,221000,Antalya,Manavgat,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça boyalı,11 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/55215120
+Antalya,Volkswagen,Polo,2012,196079,430000,Antalya,Kemer,Benzin & LPG,Manuel,Tramer Kaydı : 34000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/67420579
+Antalya,Renault,Clio,2009,205480,388000,Antalya,Kepez,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45090353
+Antalya,Renault,Megane,2013,153857,498000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/14484373
+Antalya,Fiat,Albea,2010,338760,338000,Antalya,Side,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 2 parça değişen,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74140480
+Antalya,Renault,Clio,2008,356513,294000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,19 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31544310
+Antalya,Opel,Corsa,2011,238562,278000,Antalya,Side,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/13347172
+Antalya,Renault,Symbol,2013,314827,393000,Antalya,Aksu,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/92750118
+Antalya,Renault,Symbol,2010,219322,349000,Antalya,Konyaaltı,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 159000 TL,14 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/35715361
+Antalya,Ford,Fiesta,2010,269826,395000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/59032500
+Antalya,Opel,Astra,2007,338079,231000,Antalya,Kepez,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,21 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/61235026
+Antalya,Renault,Clio,2010,179561,367000,Antalya,Alanya,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,8 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/31933972
+Antalya,Fiat,Albea,2008,290243,314000,Antalya,Serik,Hibrit,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/87234111
+Antalya,Hyundai,Getz,2010,215244,351000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/88561801
+Antalya,Renault,Clio,2013,165749,461000,Antalya,Muratpaşa,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça değişen,4 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/90680920
+Antalya,Hyundai,Getz,2005,374925,306000,Antalya,Aksu,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 1 parça değişen,18 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/98682599
+Antalya,Dacia,Sandero,2016,178873,578000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça değişen,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/74413252
+Antalya,Hyundai,Accent,2011,208101,473000,Antalya,Kemer,Benzin,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 4 parça boyalı,6 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/53822192
+Antalya,Fiat,Linea,2016,213369,563000,Antalya,Alanya,Dizel,Manuel,Ağır Hasar Kayıtlı : Evet | Tramer Kaydı : 264000 TL,20 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/50861568
+Antalya,Renault,Clio,2015,106479,548000,Antalya,Muratpaşa,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,7 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/64346255
+Antalya,Renault,Symbol,2012,202318,357000,Antalya,Döşemealtı,Dizel,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,10 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/25991344
+Antalya,Hyundai,Accent,2012,199157,449000,Antalya,Muratpaşa,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,2 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/54993950
+Antalya,Dacia,Sandero,2009,287813,294000,Antalya,Kemer,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/45019272
+Antalya,Ford,Focus,2010,285088,245000,Antalya,Muratpaşa,Benzin & LPG,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 5 parça boyalı,5 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/76864572
+Antalya,Renault,Clio,2011,200023,480000,Antalya,Side,Benzin & LPG,Manuel,Tramer Kaydı : 83000 TL,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/84086261
+Antalya,Hyundai,Accent,2014,162657,475000,Antalya,Alanya,Benzin,Manuel,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : 3 parça boyalı,9 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/86230241
+Antalya,Fiat,Doblo,2010,308518,303000,Antalya,Side,Dizel,Otomatik,Ağır Hasar Kayıtlı : Hayır | Boya-değişen : Belirtilmemiş,17 Ağustos 2026,https://www.arabam.com/ikinci-el/SYNTHETIC/ilan/34919673
